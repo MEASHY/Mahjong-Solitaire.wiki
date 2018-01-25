@@ -2,6 +2,11 @@
 <h1>The Home of MEASHY</h1>
 <p>Mahjong Solitaire repository: <a href="https://github.com/MEASHY/Mahjong-Solitaire">Mahjong Solitaire</p>
 </header>
+
+<body>
+<h2>Project Description: </h2>
+<p>To be written...</p>
+
 <body>
 <h2>Project License: </h2>
 <p>To be determined...</p>
