@@ -1,4 +1,18 @@
-Welcome to the Mahjong-Solitaire wiki!
+<header>
+<h1>The Home of MEASHY</h1>
+<p>Mahjong Solitaire repository: <a href="https://github.com/MEASHY/Mahjong-Solitaire">Mahjong Solitaire</p>
+</header>
+<body>
+<h2>Project License: </h2>
+<p>To be determined...</p>
 
-
-
+<body>
+<footer>
+<h2>The Team:</h2>
+<p>Adam Rankin: <a href="https://github.com/AdamPRankin">AdamPRankin</p>
+<p>Eddy Tang: <a href="https://github.com/EJTang">EJTang</p>
+<p>Hayden Bauder: <a href="https://github.com/htbauder">htbauder</p>
+<p>Malcolm Fischer: <a href="https://github.com/mtfische">mtfische</p>
+<p>Stuart Bildfell: <a href="https://github.com/therabidsquirel">therabidsquirel</p>
+<p>YiJi Zhao: <a href="https://github.com/Cirieneve">Cirieneve</p>
+</footer>
