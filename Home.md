@@ -13,7 +13,8 @@
 
 <body>
 <h2>Team Logistics: </h2>
-[Meeting Notes](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes)
+<a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes">Meeting Notes
+
 
 <body>
 <footer>
