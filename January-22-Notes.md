@@ -1,15 +1,15 @@
 ## Table Of Contents
 |Topics|
 |------|
-[Attendance](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#attendance)|
-[Questions and Discussions before Main Questions](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#opening-questions-and-discussions)|
-[Purpose of Mahjong Solitaire](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#purpose-of-mahjong-solitaire)|
-[The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#the-product-desired---solitary-mahjong-game)|
-[General Questions About The Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#general-questions-about-the-game)|
-[Game Features and Design](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#game-features-and-design)|
-[Researcher and Player Interface](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#researcher-and-player-interface)|
-[Summary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#summary)|
-[To-Dos](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#to-dos)|
+[Attendance](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#attendance)|
+[Questions and Discussions before Main Questions](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#opening-questions-and-discussions)|
+[Purpose of Mahjong Solitaire](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#purpose-of-mahjong-solitaire)|
+[The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notess#the-product-desired---solitary-mahjong-game)|
+[General Questions About The Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#general-questions-about-the-game)|
+[Game Features and Design](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#game-features-and-design)|
+[Researcher and Player Interface](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#researcher-and-player-interface)|
+[Summary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#summary)|
+[To-Dos](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#to-dos)|
 
 ## Attendance
 * Members In Attendance: Adam, Eddy, Hayden, Stuart, YiJi
@@ -21,7 +21,7 @@
     * Creating a Mahjong game from scratch (which is now our project)
 * Discussed at a high level what the game was again. Filling Ken in with what has been pitched to us to make sure everyone was on the same page.
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### Purpose of Mahjong Solitaire
 * Our target audience is mainly seniors, and this game is meant to help with memory and retention
@@ -31,7 +31,7 @@
         * We’ll also need to account for colourblindness (red-green being the most common kind)
     * It also means they will get tired after playing each game, so we should give them time to rest
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### The Product Desired - Solitary Mahjong Game
 * There are piles of Mahjong tiles, but we are doing tile matching (not actual Mahjong)
@@ -47,7 +47,7 @@
 * Pieces will be selected by tapping on them
 * Time limited to 15 minutes
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### General Questions About The Game
 
@@ -82,7 +82,7 @@
    * _The client will be using an ASUS Zenpad10, specifically the P00C(Z300M)_
    * _They have some references that say that this tablet is one of the better ones to use for studies, since there may not be as many faults for the operation of the tablet button wise_
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### Game Features and Design
 
@@ -105,7 +105,7 @@
 **4. Are there existing assets that we could use, or should we create them?**
    * _We do not have any assets, and therefore would have to create them ourselves._
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### Researcher and Player Interface
 
@@ -125,7 +125,7 @@
 **4. Is there a list of everything you want to display to the user, or do some things not matter whether they’re included or not? (Display number of free tiles remaining? Display number of matches possible? Etc.)**
    * _As discussed earlier, we do not want to fill the display with much other than the game. This is because some users may find that the scores and extra material displayed distracting._
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ### Summary
 * Games concept was discussed with the client.
@@ -135,7 +135,7 @@
 * Discussed the researcher side of the application and what is expected and desired if possible. 
 * Gained significant amount of information we can use to start developing our documentation from.
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
 
 ## To-Dos
 * Create clear use cases that correspond to user stories
@@ -146,4 +146,4 @@
 * Write a project description
 * Decide on a viable release plan
 
-[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#table-of-contents)
