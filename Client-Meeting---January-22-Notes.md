@@ -5,6 +5,7 @@
 [Questions and Discussions before Main Questions](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#opening-questions-and-discussions)|
 [Purpose of Mahjong Solitaire](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#purpose-of-mahjong-solitaire)|
 [The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#the-product-desired---solitary-mahjong-game)|
+[General Questions About The Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#general-questions-about-the-game)|
 [To-Do](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#to-do)|
 
 ## Attendance
@@ -17,6 +18,8 @@
     * Creating a Mahjong game from scratch (which is now our project)
 * Discussed at a high level what the game was again. Filling Ken in with what has been pitched to us to make sure everyone was on the same page.
 
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+
 ### Purpose of Mahjong Solitaire
 * Our target audience is mainly seniors, and this game is meant to help with memory and retention
     * We want something simple so there is less of a learning curve and they can just play 
@@ -24,6 +27,8 @@
     * Our UI will need to be intuitive and large so it doesn’t strain their eyes
         * We’ll also need to account for colourblindness (red-green being the most common kind)
     * It also means they will get tired after playing each game, so we should give them time to rest
+
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
 
 ### The Product Desired - Solitary Mahjong Game
 * There are piles of Mahjong tiles, but we are doing tile matching (not actual Mahjong)
@@ -39,7 +44,27 @@
 * Pieces will be selected by tapping on them
 * Time limited to 15 minutes
 
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
 
+### General Questions About The Game
+
+1. Can you provide a full list of all the play information you’re looking for? What about things like incorrect matches?
+   
+   _User_
+   * _They need to know when they make a mistake._
+   * _They should know that they made a correct move._
+   * _Score can be displayed at the very end of the game (having the score displayed on the screen can get distracting)_
+
+   _Researcher_
+   * _Number of attempts_
+   * _Number of successes_
+   * _Number of Failures_
+   * _How much they select and deselect it_
+   * _Number of hints_
+   * _Games, dates, layouts_
+   * _Export data to Excel sheet_
+
+   *_These will be needed for each participant and each time they’ve played_*
 
 
 
