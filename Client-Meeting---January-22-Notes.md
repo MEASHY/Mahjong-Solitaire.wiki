@@ -48,7 +48,7 @@
 
 ### General Questions About The Game
 
-1. Can you provide a full list of all the play information you’re looking for? What about things like incorrect matches?
+**1. Can you provide a full list of all the play information you’re looking for? What about things like incorrect matches?**
    
    _User_
    * _They need to know when they make a mistake._
@@ -64,7 +64,13 @@
    * _Games, dates, layouts_
    * _Export data to Excel sheet_
 
-   *_These will be needed for each participant and each time they’ve played_*
+   _These will be needed for each participant and each time they’ve played_
+
+**2. How should puzzles be generated? (premade puzzles, randomly placed tiles, randomly placed tiles in a specific shape, etc.)**
+   * _Start off with premade puzzles, then we can do random generation later on._
+   * _Best to start off with premade puzzles so that we can standardize evaluations_
+   * _Talk with Victor to ask about how he implemented Bejeweled_
+
 
 
 
