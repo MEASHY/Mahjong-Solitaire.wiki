@@ -9,7 +9,7 @@
 [Game Features and Design](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#game-features-and-design)|
 [Researcher and Player Interface](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#researcher-and-player-interface)|
 [Summary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#summary)|
-[To-Do](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#to-do)|
+[To-Dos](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#to-dos)|
 
 ## Attendance
 * Members In Attendance: Adam, Eddy, Hayden, Stuart, YiJi
@@ -137,6 +137,13 @@
 
 [Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
 
-## To-Do
+## To-Dos
+* Create clear use cases that correspond to user stories
+* Define a glossary of terms
+* Design a navigation diagram with clear flow of use cases
+* Design a mock UI
+* Create UML class diagrams
+* Write a project description
+* Decide on a viable release plan
 
-
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
