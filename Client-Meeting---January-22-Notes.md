@@ -49,28 +49,47 @@
 ### General Questions About The Game
 
 **1. Can you provide a full list of all the play information you’re looking for? What about things like incorrect matches?**
-   
-   _User_
-   * _They need to know when they make a mistake._
-   * _They should know that they made a correct move._
-   * _Score can be displayed at the very end of the game (having the score displayed on the screen can get distracting)_
+   * _User_
+       * _They need to know when they make a mistake_
+       * _They should know that they made a correct move_
+       * _Score can be displayed at the very end of the game (having the score displayed on the screen can get distracting)_
 
-   _Researcher_
-   * _Number of attempts_
-   * _Number of successes_
-   * _Number of Failures_
-   * _How much they select and deselect it_
-   * _Number of hints_
-   * _Games, dates, layouts_
-   * _Export data to Excel sheet_
-
-   _These will be needed for each participant and each time they’ve played_
-
+   * _Researcher_
+       * _Number of attempts_
+       * _Number of successes_
+       * _Number of Failures_
+       * _How much they select and deselect it_
+       * _Number of hints_
+       * _Games, dates, layouts_
+       * _Export data to Excel sheet_
+       * _These will be needed for each participant and each time they’ve played_
+  
 **2. How should puzzles be generated? (premade puzzles, randomly placed tiles, randomly placed tiles in a specific shape, etc.)**
-   * _Start off with premade puzzles, then we can do random generation later on._
+   * _Start off with premade puzzles, then we can do random generation later on_
    * _Best to start off with premade puzzles so that we can standardize evaluations_
-   * _Talk with Victor to ask about how he implemented Bejeweled_
+   * _Talk with Victor Guana to ask about how he implemented Bejeweled_
 
+**3. Is this game purely for research purposes? Would you allow the users to play out of their examination time frame? If so, how should this be addressed?**
+   * _Gameplay, about 15-20 minutes to get a good sense of the game_
+   * _Evaluation of effectiveness - literature suggest that the game needs to be played at least twice a week and 15 minutes each time to be effective_
+   * _Looking at engagement data_
+   * _Game will require a login, so we will probably not allow users to use this game outside of testing periods for the time being_
+
+**4. In the specifications, you mention that this will be a tablet based game. Is this the only way of interaction the users will have with the game? What kind of tablet are you thinking of using?**
+   * _The client will be using an ASUS Zenpad10, specifically the P00C(Z300M)_
+   * _They have some references that say that this tablet is one of the better ones to use for studies, since there may not be as many faults for the operation of the tablet button wise_
+
+### Game Features and Design
+
+**1. Can a puzzle become unsolvable or should the puzzle be solvable at every move?**
+   * _The game should always be solvable_
+   * _We want to be tracking the cognitive ability of users and this is done with measuring based on time_
+   * _Therefore all puzzles must be solvable at every move_
+
+**2. Can we have access/screenshots/video of the other games already produced for reference regarding style?**
+   * _We were directed to Mahjong.com to get an idea of the game we are developing._
+   * _We want to make sure that the game is **realistic** and **recognizable** since we want to tap into the memories of the potential users._
+   * _Make use of contrast for color blind users. Help them distinguish between the foreground and background_
 
 
 
