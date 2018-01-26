@@ -79,6 +79,8 @@
    * _The client will be using an ASUS Zenpad10, specifically the P00C(Z300M)_
    * _They have some references that say that this tablet is one of the better ones to use for studies, since there may not be as many faults for the operation of the tablet button wise_
 
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+
 ### Game Features and Design
 
 **1. Can a puzzle become unsolvable or should the puzzle be solvable at every move?**
@@ -91,7 +93,16 @@
    * _We want to make sure that the game is **realistic** and **recognizable** since we want to tap into the memories of the potential users._
    * _Make use of contrast for color blind users. Help them distinguish between the foreground and background_
 
+**3. How did you want the player to progress through “different levels of difficulty”?**
+   * _We discussed how we would want a warm up period for games. This would get users minds running to start their cognitive tasks_
+   * _Level selection_
+       * _Game auto detects if the player can move onto the next level (not needed for earlier implementations of the game)_
+   * _Difficulty selection that would require the researcher to select the level manually._
 
+**4. Are there existing assets that we could use, or should we create them?**
+   * _We do not have any assets, and therefore would have to create them ourselves._
+
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
 
 
 ## To-Do
