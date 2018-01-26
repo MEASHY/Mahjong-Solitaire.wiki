@@ -6,6 +6,9 @@
 [Purpose of Mahjong Solitaire](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#purpose-of-mahjong-solitaire)|
 [The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#the-product-desired---solitary-mahjong-game)|
 [General Questions About The Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#general-questions-about-the-game)|
+[Game Features and Design](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#game-features-and-design)|
+[Researcher and Player Interface](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#researcher-and-player-interface)|
+[Summary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#summary)|
 [To-Do](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes#to-do)|
 
 ## Attendance
@@ -103,6 +106,33 @@
    * _We do not have any assets, and therefore would have to create them ourselves._
 
 [Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+
+### Researcher and Player Interface
+
+**1. What kind of things are we looking for in the researcher end of the application? (Graphical displays, statistics etc. or are we just looking to store the data using the API provided to us?)**
+   * _There is currently no researcher interface. To obtain data, researchers currently have to receive dumps or exports of the data inside the system, which would then have to be processed in other formats before they actually use it. To ease this we could, but are not required to:_
+       * _Implement a interface for the researcher to view statistics without having to export the data._
+       * _Allow for export of the data into a spreadsheet so they can use it in their other systems._
+
+**2. What data should we display for the user? (number of hints, time elapsed, moves made, # of moves available, etc)**
+   * _Hints - after about 3 failed attempts, we can highlight a possible solution. This was left fairly open, and can be discussed further later on in development as well._
+
+**3. Where do we move the user to after completing the puzzle? (move back to difficulty choice, show stats of the game, repeat the game)**
+   * _The game should run for 15 minutes (with some included break time in between) and cut the user off at 15 minutes to allow for consistent datasets._
+   * _Ideally we would want the game to progress itself, but we could allow some interaction of the researcher for now. _
+   * _We can test this internally to see how the progression goes. We can also get the client(s) to test this to see how they feel about the flow of the implementations._
+
+**4. Is there a list of everything you want to display to the user, or do some things not matter whether they’re included or not? (Display number of free tiles remaining? Display number of matches possible? Etc.)**
+   * _As discussed earlier, we do not want to fill the display with much other than the game. This is because some users may find that the scores and extra material displayed distracting._
+
+### Summary
+* Games concept was discussed with the client.
+    * Narrowed the requirements of what we are creating
+    * Bring everyone onto the same page. Making sure that our client’s idea and our developers understanding of what we are creating matches.
+* Discussed details of the user side of the application and what is expected.
+* Discussed the researcher side of the application and what is expected and desired if possible. 
+* Gained significant amount of information we can use to start developing our documentation from.
+
 
 
 ## To-Do
