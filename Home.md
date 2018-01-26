@@ -12,6 +12,12 @@
 <p>To be determined...</p>
 
 <body>
+<h2>Team Logistics: </h2>
+[Meeting Notes]()
+[Memos/Reminders]()
+[Research]()
+
+<body>
 <footer>
 <h2>The Team:</h2>
 <p>Adam Rankin: <a href="https://github.com/AdamPRankin">AdamPRankin</p>
