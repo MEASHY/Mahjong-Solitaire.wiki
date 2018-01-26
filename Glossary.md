@@ -16,13 +16,6 @@
 </tr>
 
 <tr>
-	<td>Mood</td>
-	<td>"A state or quality of feeling at a particular time."
-<br>http://www.dictionary.com/browse/mood?s=t - 02/17/2017
-<br><br>In the context of WhatsMyMood, mood will refer to a complete entry. This will include the emotional state and any other additional details entered by the user. </td>
-</tr>
-
-<tr>
 	<td>Participating Actors</td>
 	<td>"A role that is involved in the task for a use case."
 <br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
@@ -54,9 +47,9 @@
 </tr>
 
 <tr>
-	<td>Storyboard</td>
+	<td>Navigation Diagram</td>
 	<td>"A sequential, visual representation of interacting with a product."
-<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
+<br>Adapted from Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
 </tr>
 
 <tr>
