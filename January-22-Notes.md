@@ -4,7 +4,7 @@
 [Attendance](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#attendance)|
 [Questions and Discussions before Main Questions](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#opening-questions-and-discussions)|
 [Purpose of Mahjong Solitaire](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#purpose-of-mahjong-solitaire)|
-[The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notess#the-product-desired---solitary-mahjong-game)|
+[The Product Desired - Solitary Mahjong Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#the-product-desired---solitary-mahjong-game)|
 [General Questions About The Game](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#general-questions-about-the-game)|
 [Game Features and Design](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#game-features-and-design)|
 [Researcher and Player Interface](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes#researcher-and-player-interface)|
