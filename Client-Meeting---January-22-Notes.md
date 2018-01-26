@@ -125,6 +125,8 @@
 **4. Is there a list of everything you want to display to the user, or do some things not matter whether they’re included or not? (Display number of free tiles remaining? Display number of matches possible? Etc.)**
    * _As discussed earlier, we do not want to fill the display with much other than the game. This is because some users may find that the scores and extra material displayed distracting._
 
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
+
 ### Summary
 * Games concept was discussed with the client.
     * Narrowed the requirements of what we are creating
@@ -133,7 +135,7 @@
 * Discussed the researcher side of the application and what is expected and desired if possible. 
 * Gained significant amount of information we can use to start developing our documentation from.
 
-
+[Return to Top](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meeting---January-22-Notes)
 
 ## To-Do
 
