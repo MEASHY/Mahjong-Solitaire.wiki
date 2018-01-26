@@ -14,6 +14,7 @@
 <body>
 <h2>Team Logistics: </h2>
 <a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes">Meeting Notes
+<a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings">Reminders and Meetings
 
 
 <body>
