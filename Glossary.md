@@ -38,8 +38,8 @@
 	</tr>
 <tr>
 <tr>
-	<td>FunctionName</td>
-	<td>What the function does.</td>
+	<td>N/A</td>
+	<td>N/A</td>
 </tr>
 </table>
 
