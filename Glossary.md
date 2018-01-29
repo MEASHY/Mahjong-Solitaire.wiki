@@ -106,7 +106,7 @@
 
 <tr>
 	<td>UniCog</td>
-	<td></td>
+	<td>A back-end API to handle our data.</td>
 </tr>
 
 </table>
