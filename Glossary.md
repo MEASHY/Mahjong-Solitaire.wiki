@@ -94,22 +94,12 @@
 
 <tr>
 	<td>Researcher</td>
-	<td></td>
+	<td>"Someone whose job is to study a subject carefully, especially in order to discover new information or understand the subject better" <br>https://dictionary.cambridge.org/dictionary/english/researcher</td>
 </tr>
 
 <tr>
-	<td>Game</td>
-	<td></td>
-</tr>
-
-<tr>
-	<td>Tile</td>
-	<td></td>
-</tr>
-
-<tr>
-	<td>Tile Matching</td>
-	<td></td>
+	<td>Tile (Mahjong)</td>
+	<td> A rectangular game piece with art or symbols on it's face. </td>
 </tr>
 
 <tr>
