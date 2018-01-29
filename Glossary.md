@@ -73,6 +73,36 @@
 	<td>A back-end API to handle our data.</td>
 </tr>
 
+<tr>
+	<td>Session</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Game Lobby</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>End Lobby</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Login Form</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Researcher View</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Game Board</td>
+	<td></td>
+</tr>
+
 </table>
 
 <table>
