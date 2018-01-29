@@ -84,12 +84,12 @@
 
 <tr>
 	<td>Mahjong</td>
-	<td>"a game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
+	<td>"A game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
 </tr>
 
 <tr>
 	<td>Player</td>
-	<td></td>
+	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player</td>
 </tr>
 
 <tr>
