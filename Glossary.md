@@ -4,6 +4,33 @@
 	</tr>
 
 <tr>
+	<td>End Screen</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Game</td>
+	<td></td>
+</tr>
+
+
+<tr>
+	<td>Gameboard</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Game Lobby</td>
+	<td></td>
+</tr>
+
+
+<tr>
+	<td>Login Form</td>
+	<td></td>
+</tr>
+
+<tr>
 	<td>Mahjong</td>
 	<td>"A game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
 </tr>
@@ -20,9 +47,25 @@
         <br> A participant who is not playing the game, but is collecting and observing the performance data of the players.</td>
 </tr>
 
+
+<tr>
+	<td>Researcher View</td>
+	<td></td>
+</tr>
+
+<tr>
+	<td>Session</td>
+	<td></td>
+</tr>
+
 <tr>
 	<td>Tile (Mahjong)</td>
 	<td> A rectangular game piece with art or symbols on it's face. </td>
+</tr>
+
+<tr>
+	<td>Tileset</td>
+	<td></td>
 </tr>
 
 <tr>
