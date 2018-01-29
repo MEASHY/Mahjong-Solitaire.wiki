@@ -84,7 +84,7 @@
 
 <tr>
 	<td>Mahjong</td>
-	<td></td>
+	<td>"a game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
 </tr>
 
 <tr>
