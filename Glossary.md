@@ -126,5 +126,5 @@
 </table>
 
 ## **Competitors**
-Insert Competitor
+Mahjong.com is a competitor service which allows users to play Mahjong online.
 <br>Insert More Competitors
