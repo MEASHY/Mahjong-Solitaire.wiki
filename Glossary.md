@@ -4,12 +4,6 @@
 	</tr>
 
 <tr>
-	<td>Participating Actors</td>
-	<td>"A role that is involved in the task for a use case."
-<br>Client Needs and Software Requirements Glossary provided by Ken Wong - 02/17/2017</td>
-</tr>
-
-<tr>
 	<td>Mahjong</td>
 	<td>"A game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
 </tr>
