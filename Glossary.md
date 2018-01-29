@@ -89,12 +89,14 @@
 
 <tr>
 	<td>Player</td>
-	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player</td>
+	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player
+        <br> A participant who is playing the game, and has their performance monitored and rated.</td>
 </tr>
 
 <tr>
 	<td>Researcher</td>
-	<td>"Someone whose job is to study a subject carefully, especially in order to discover new information or understand the subject better" <br>https://dictionary.cambridge.org/dictionary/english/researcher</td>
+	<td>"Someone whose job is to study a subject carefully, especially in order to discover new information or understand the subject better" <br>https://dictionary.cambridge.org/dictionary/english/researcher 
+        <br> A participant who is not playing the game, but is collecting and observing the performance data of the players.</td>
 </tr>
 
 <tr>
