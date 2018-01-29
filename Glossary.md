@@ -87,5 +87,4 @@
 </table>
 
 ## **Competitors**
-[Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online.
-<br>Insert More Competitors
+[Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online. However, it does not guarantee solvability. 
