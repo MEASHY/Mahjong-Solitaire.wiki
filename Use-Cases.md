@@ -212,5 +212,21 @@ Test Source|
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
 |Exception Path| Player selects tiles that do not match<br>Player is not notified of a correct match
 |Test Description| Test that the player is notified of a correct match
-<br> 2. Test that the tiles are removed from the gameboard 
+<br>2. Test that the tiles are removed from the gameboard 
+|Test Source||
+
+|Use Case Number||
+|---|---|
+|Use Case Name|Incorrect Tile Match
+|Triggering Event|Player selects two non-matching tiles
+|Description|Player selects two non-matching tiles and feedback is given that they are incorrect
+|Participating Actors|Player
+|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has selected two non-matching tiles
+|Postconditions|Player is notified of an incorrect match<br>Tiles are de-selected
+|Input|Players selects two non-matching tiles
+|Output|Player is notified of an incorrect match<br>Tiles are de-selected
+|Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
+|Exception Path| 1.Player selects tiles that  match<br>2.Player is notified of a correct match<br>3.Tiles are removed
+|Test Description| Test that the player is notified of an incorrect match
+<br>2. Test that the tiles are de-selected 
 |Test Source||
