@@ -32,11 +32,6 @@
 </tr>
 
 <tr>
-	<td>Mahjong</td>
-	<td>"A game of Chinese origin usually played by four persons with 144 dominolike pieces or tiles marked in suits, counters, and dice, the object being to build a winning combination of pieces."<br>http://www.dictionary.com/browse/mahjong</td>
-</tr>
-
-<tr>
 	<td>Player</td>
 	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player
         <br> A participant who is playing the game, and has their performance monitored and rated.</td>
@@ -51,22 +46,23 @@
 
 <tr>
 	<td>Researcher View</td>
-	<td></td>
+	<td> The information and statistics which are specifically available to the researchers, such as player statistics.</td>
 </tr>
 
 <tr>
 	<td>Session</td>
-	<td></td>
+	<td> The period of time where the User is logged in and may play games or change settings.</td>
 </tr>
 
 <tr>
 	<td>System</td>
-	<td></td>
+	<td> "A regularly interacting or interdependent group of items forming a unified whole" <br>
+        https://www.merriam-webster.com/dictionary/system</td>
 </tr>
 
 <tr>
 	<td>Tile (Mahjong)</td>
-	<td> A rectangular game piece with art or symbols on it's face. </td>
+	<td> A rectangular game piece with art or symbols on it's face. Typically symbols from the Chinese game "Mahjong".</td>
 </tr>
 
 <tr>
