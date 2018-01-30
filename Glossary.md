@@ -10,7 +10,7 @@
 
 <tr>
 	<td>Game</td>
-	<td></td>
+	<td> In a game of Mahjong, the Player must select matching Tiles on the Game Board to remove them and acumulate score. The game ends when the timer runs out, or all pieces have been matched.</td>
 </tr>
 
 
@@ -21,7 +21,8 @@
 
 <tr>
 	<td>Game Lobby</td>
-	<td></td>
+	<td> A menu where to Player or Researcher can change settings related to the game, such as difficulty or Tilesets,
+ and where they can choose to begin playing Mahjong.</td>
 </tr>
 
 
