@@ -186,10 +186,10 @@ Player is currently in a game
 |Exception Path|Tile is not currently selectable by the player 
 ||Tile is not selected 
 ||Feedback is given to indicate the tile cannot be selected
-|Test Description| 1. Test that the tile is selected after the player’s selection
-1. Test that the player is notified on the selection of the tile
-1. Test that the selection of an unselectable tile does not select it
-1. Test that the player is notified that they were unable to select an unselectable tile
+|Test Description| 1. Test that the tile is selected after the player’s selection <br>
+2. Test that the player is notified on the selection of the tile <br>
+3. Test that the selection of an unselectable tile does not select it <br>
+4. Test that the player is notified that they were unable to select an unselectable tile
 |Test Source||
 
 
