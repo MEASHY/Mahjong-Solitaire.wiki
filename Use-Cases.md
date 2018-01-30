@@ -73,10 +73,40 @@ Test Source|
 |Input| Researcher will input their login information and submit it
 |Output| Researcher is redirected to researcher view in the web application
 |Normal Execution Path| 1. Researcher fills out login form <br>2. Researcher submits login form <br>3. Researcher is redirected to the researcher view of the game
-|Exception Path| 1. Login incorrect <br>&emsp;a. Login information is incorrect <br>&emsp;b. Researcher is redirected to the login screen with an error indicating that there are no matching <br>&emsp;&emsp;credentials <br>2. EP1
+|Exception Path| 1. Login incorrect <br>&emsp;a. Login information is incorrect <br>&emsp;b. Researcher is redirected to the login screen with an error indicating that there are no matching credentials <br>2. EP1
 |Test Description| 1. Test that the researcher credentials are validated correctly <br>2. Test that the researcher is redirected to the researcher view 
 |Test Source|
 
+
+|Use Case Number|4|
+|---|---|
+|Use Case Name| Select Tileset
+|Triggering Event| Researcher selects a tileset suitable for the player
+|Description| Selects a tileset for use in the Mahjong session
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br>2. Player is logged in <br>3. Player is in the game lobby
+|Postconditions| The tileset for the session is changed
+|Input| Researcher selects a tileset
+|Output| The tileset for the session is changed
+|Normal Execution Path| 1. Researcher selects a tileset <br>2. The rest of the Mahjong session uses the tileset selected
+|Exception Path| 1. EP1
+|Test Description| 1. Test that the tileset changes after selection
+|Test Source|
+
+|Use Case Number|5|
+|---|---|
+|Use Case Name| Select Difficulty Level
+|Triggering Event| Researcher selects an appropriate difficulty level for the player
+|Description| The difficulty of the Mahjong game is determined
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br>2. Player is logged in <br>3. Player is in the game lobby
+|Postconditions| 1. Game difficulty is selected
+|Input| Researcher selects difficulty
+|Output| Difficulty of a game of Mahjong Solitaire is determined
+|Normal Execution Path| 1. Researcher selects difficulty level <br>2. Difficulty level of the Mahjong game is changed
+|Exception Path| 1. EP1
+|Test Description| 1. Test that after selection, the difficulty of the Mahjong game is changed
+|Test Source|
 
 |Use Case Number|6|
 |---|---|
