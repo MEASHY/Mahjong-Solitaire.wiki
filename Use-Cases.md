@@ -32,7 +32,7 @@
 |Test Description| 
 |Test Source|
 
-|Use Case Number||
+|Use Case Number|1|
 |---|---|
 |Use Case Name| Select Mahjong Solitaire from UniCog Games
 |Triggering Event| Researcher decides to use Mahjong Solitaire
@@ -46,3 +46,67 @@ Normal Execution Path| 1. Go to UniCog games <br>2. Select Mahjong from UniCog g
 Exception Path| 1. EP1
 Test Description| 1. Test to make sure that the redirection is fine with every iteration
 Test Source|
+
+
+|Use Case Number|2|
+|---|---|
+|Use Case Name| Begin A Game of Mahjong Solitaire
+|Triggering Event| Player is ready to begin a game of Mahjong Solitaire
+|Description| The player confirms they are ready to begin the game
+|Participating Actors| Player
+|Preconditions| 1. Server is available <br>2. The player is logged in <br>3. The player has indicated they are ready to begin the game
+|Postconditions| The game begins
+|Input| The player indicates they are ready to begin the game
+|Output| The game begins
+|Normal Execution Path| 1. System redirects the player to the game
+|Exception Path| 1. EP1
+|Test Description| 1. Test that when the player indicates to begin the game, the game begins
+|Test Source|
+
+
+|Use Case Number||
+|---|---|
+|Use Case Name|
+|Triggering Event|
+|Description|
+|Participating Actors|
+|Preconditions|
+|Postconditions|
+|Input|
+|Output|
+|Normal Execution Path|
+|Exception Path|
+|Test Description| 
+|Test Source|
+
+
+|Use Case Number||
+|---|---|
+|Use Case Name|
+|Triggering Event|
+|Description|
+|Participating Actors|
+|Preconditions|
+|Postconditions|
+|Input|
+|Output|
+|Normal Execution Path|
+|Exception Path|
+|Test Description| 
+|Test Source|
+
+
+|Use Case Number||
+|---|---|
+|Use Case Name|
+|Triggering Event|
+|Description|
+|Participating Actors|
+|Preconditions|
+|Postconditions|
+|Input|
+|Output|
+|Normal Execution Path|
+|Exception Path|
+|Test Description| 
+|Test Source|
