@@ -15,7 +15,7 @@
 
 
 <tr>
-	<td>Gameboard</td>
+	<td>Game Board</td>
 	<td> The arrangement of all Mahjong tiles which the Player can interact with.</td>
 </tr>
 
@@ -39,8 +39,7 @@
 
 <tr>
 	<td>Researcher</td>
-	<td>"Someone whose job is to study a subject carefully, especially in order to discover new information or understand the subject better" <br>https://dictionary.cambridge.org/dictionary/english/researcher 
-        <br> A participant who is not playing the game, but is collecting and observing the performance data of the players.</td>
+	<td>A participant who is not playing the game, but is collecting and observing the performance data of the players.</td>
 </tr>
 
 
