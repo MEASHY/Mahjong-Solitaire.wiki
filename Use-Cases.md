@@ -11,7 +11,7 @@
 
 <tr>
 	<td>EP2</td>
-	<td>1.Action taken is unavailable <br>System informs the player or researcher that this action is unavailable</td>
+	<td>1. Action taken is unavailable <br>2. System informs the player or researcher that this action is unavailable</td>
 </tr>
 </table>
 
