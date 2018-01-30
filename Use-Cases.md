@@ -123,4 +123,17 @@ Test Source|
 |Test Description| 1. Test that when the player indicates to begin the game, the game begins
 |Test Source|
 
-
+|Use Case Number|7|
+|---|---|
+|Use Case Name| Cancel A Game of Mahjong Solitaire
+|Triggering Event| Researcher chooses to cancel the Mahjong game
+|Description| Voids the Mahjong game
+|Participating Actors| Player, Researcher
+|Preconditions| 1. Player is currently playing a Mahjong game
+|Postconditions| 1. The game is voided and they are returned to the game lobby as if the game never occurred
+|Input| Researcher chooses to cancel the Mahjong game
+|Output| The session is rolled back to before the game began
+|Normal Execution Path| 1. Researcher indicates they are cancelling the game <br>2. Researcher confirms selection
+|Exception Path| 1. EP1
+|Test Description| 1. Test that the timer is rolled back to before the game began <br>2. Test that the player is returned to the game lobby
+|Test Source|
