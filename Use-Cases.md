@@ -137,3 +137,33 @@ Test Source|
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the timer is rolled back to before the game began <br>2. Test that the player is returned to the game lobby
 |Test Source|
+
+|Use Case Number|8|
+|---|---|
+|Use Case Name| Pause Timer
+|Triggering Event| A Mahjong game ends
+|Description| At the end of a Mahjong game, pause a non-visible timer
+|Participating Actors| Player
+|Preconditions| 1. Server is available <br>2. Player is logged in <br>3. A Mahjong Solitaire game has ended <br>4. Player is at the end screen
+|Postconditions| A non-visible timer has paused in the background
+|Input| Player has completed a Mahjong game
+|Output| A non-visible timer has paused in the background
+|Normal Execution Path| 1. A non-visible timer has been paused
+|Exception Path| N/A
+|Test Description| 1. Test if the timer has paused in the background <br>2. Test that the timer will conclude the session when it runs down
+|Test Source|
+
+|Use Case Number|9|
+|---|---|
+|Use Case Name| Resume Timer
+|Triggering Event| A Mahjong game begins
+|Description| At the beginning of a Mahjong game, resume a non-visible timer
+|Participating Actors| Player
+|Preconditions| 1. Server is available <br>2. Player is logged in <br>3. A Mahjong Solitaire game has begun
+|Postconditions|1. A non-visible timer has resumed in the background
+|Input| Player has started a Mahjong game
+|Output| A non-visible timer has resumed in the background
+|Normal Execution Path| 1. A non-visible timer has been resumed
+|Exception Path| N/A
+|Test Description| 1. Test if the timer has resumed in the background <br>2. Test that the timer will conclude the session when it runs down
+|Test Source|
