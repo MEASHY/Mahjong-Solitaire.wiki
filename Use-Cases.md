@@ -181,8 +181,8 @@ Player is currently in a game
 |Postconditions|Player is notified that they have selected a tile
 |Input|Player selects a tile
 |Output|Feedback is given to indicate that a tile has been selected
-|Normal Execution Path| 1.Player selects a tile
- 1.Tile is selected
+|Normal Execution Path| 1. Player selects a tile
+1. Tile is selected
 Player is notified that they have selected a tile
 
 |Exception Path|Tile is not currently selectable by the player 
