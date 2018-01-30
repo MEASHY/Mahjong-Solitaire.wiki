@@ -28,7 +28,7 @@
 
 <tr>
 	<td>Login Form</td>
-	<td></td>
+	<td> Where the user is prompted to enter their credentials before accessing the Game Lobby, so that actions can be tracked and identifiable.</td>
 </tr>
 
 <tr>
