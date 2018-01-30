@@ -85,7 +85,7 @@ Test Source|
 |Description| Selects a tileset for use in the Mahjong session
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br>2. Player is logged in <br>3. Player is in the game lobby
-|Postconditions| The tileset for the session is changed
+|Postconditions|1. The tileset for the session is changed
 |Input| Researcher selects a tileset
 |Output| The tileset for the session is changed
 |Normal Execution Path| 1. Researcher selects a tileset <br>2. The rest of the Mahjong session uses the tileset selected
@@ -115,7 +115,7 @@ Test Source|
 |Description| The player confirms they are ready to begin the game
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br>2. The player is logged in <br>3. The player has indicated they are ready to begin the game
-|Postconditions| The game begins
+|Postconditions|1. The game begins
 |Input| The player indicates they are ready to begin the game
 |Output| The game begins
 |Normal Execution Path| 1. System redirects the player to the game
@@ -145,7 +145,7 @@ Test Source|
 |Description| At the end of a Mahjong game, pause a non-visible timer
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br>2. Player is logged in <br>3. A Mahjong Solitaire game has ended <br>4. Player is at the end screen
-|Postconditions| A non-visible timer has paused in the background
+|Postconditions| 1. A non-visible timer has paused in the background
 |Input| Player has completed a Mahjong game
 |Output| A non-visible timer has paused in the background
 |Normal Execution Path| 1. A non-visible timer has been paused
@@ -236,7 +236,7 @@ Test Source|
 |Description|The player is notified they have gained access to a hint 
 |Participating Actors|Player
 |Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
-|Postconditions|Feedback regarding the available hint is given
+|Postconditions|1. Feedback regarding the available hint is given
 |Input|Player makes a third consecutive incorrect match
 |Output|The player is notified they have gained access to a hint
 |Normal Execution Path| 1. Player makes three consecutive attempts without a match<br>2. Player is notified of an available hint
