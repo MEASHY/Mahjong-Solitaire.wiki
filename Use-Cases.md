@@ -169,38 +169,31 @@ Test Source|
 |Test Source|
 
 
-Use Case Number
-
+|Use Case Number||
 |---|---|
-|Use Case Name|Select Mahjong Tile|
-|Triggering Event|Player selects an unselected Mahjong tile|
-|Description|The player selects a Mahjong tile|
-|Participating Actors|Player|
-|Preconditions|Server is available||
-|Player is logged in||
-|Player is currently in a game||
-|Postconditions|
-Player is notified that they have selected a tile
-Input
-Player selects a tile 
-Output
-Feedback is given to indicate that a tile has been selected
-Normal Execution Path
-Player selects a tile
-Tile is selected
+|Use Case Name|Select Mahjong Tile
+|Triggering Event|Player selects an unselected Mahjong tile
+|Description|The player selects a Mahjong tile
+|Participating Actors|Player
+|Preconditions|Server is available
+Player is logged in
+Player is currently in a game
+|Postconditions|Player is notified that they have selected a tile
+|Input|Player selects a tile
+|Output|Feedback is given to indicate that a tile has been selected
+|Normal Execution Path| 1.Player selects a tile
+ 1.Tile is selected
 Player is notified that they have selected a tile
 
-Exception Path
-Tile is not currently selectable by the player 
+|Exception Path|Tile is not currently selectable by the player 
 Tile is not selected 
 Feedback is given to indicate the tile cannot be selected
 
-Test Description
-Test that the tile is selected after the player’s selection
-Test that the player is notified on the selection of the tile
-Test that the selection of an unselectable tile does not select it
-Test that the player is notified that they were unable to select an unselectable tile
+|Test Description| 1. Test that the tile is selected after the player’s selection
+1. Test that the player is notified on the selection of the tile
+1. Test that the selection of an unselectable tile does not select it
+1. Test that the player is notified that they were unable to select an unselectable tile
 
-Test Source
+|Test Source||
 
 
