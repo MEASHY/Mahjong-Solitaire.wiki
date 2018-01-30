@@ -186,4 +186,20 @@ Player is currently in a game
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it <br> 4. Test that the player is notified that they were unable to select an unselectable tile
 |Test Source||
 
-
+|Use Case Number||
+|---|---|
+|Use Case Name|De-select Mahjong Tile
+|Triggering Event|Player selects a selected Mahjong tile
+|Description|The player de-selects a Mahjong tile
+|Participating Actors|Player
+|Preconditions|Server is available
+Player is logged in
+Player is currently in a game
+A tile is slected
+|Postconditions|Player is notified that they have de-selected a tile
+|Input|Player selects a tile
+|Output|Feedback is given to indicate that a tile has been de-selected
+|Normal Execution Path| 1. Player de-selects a tile<br>2. Tile is de-selected
+|Exception Path| 1. Tile is not currently selected by the player <br>&emsp;a. Tile is selected
+|Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile <br> 
+|Test Source||
