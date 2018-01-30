@@ -225,7 +225,7 @@ Test Source|
 |Input|Players selects two non-matching tiles
 |Output|Player is notified of an incorrect match<br>Tiles are de-selected
 |Normal Execution Path|1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
-|Exception Path|1.Player selects tiles that  match<br>2.Player is notified of a correct match<br>3.Tiles are removed
+|Exception Path|1. Player selects tiles that  match<br>2. Player is notified of a correct match<br>3. Tiles are removed
 |Test Description|1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source||
 
@@ -254,7 +254,7 @@ Test Source|
 |Postconditions|1. The player is shown a valid move
 |Input|Player selects hint option
 |Output|A matching set of selectable of tiles are indicated
-|Normal Execution Path| 1.Player requests hint<br>2. Hint is displayed
+|Normal Execution Path| 1. Player requests hint<br>2. Hint is displayed
 |Exception Path| 1.EP2
-|Test Description| 1.Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
+|Test Description| 1. Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
 |Test Source||
