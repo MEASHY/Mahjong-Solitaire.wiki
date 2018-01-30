@@ -16,7 +16,7 @@
 
 <tr>
 	<td>Gameboard</td>
-	<td></td>
+	<td> The arrangement of all Mahjong tiles which the Player can interact with.</td>
 </tr>
 
 <tr>
@@ -70,7 +70,7 @@
 
 <tr>
 	<td>Tileset</td>
-	<td></td>
+	<td> A set of Mahjong tiles which conform to a specific theme and color palette.</td>
 </tr>
 
 <tr>
