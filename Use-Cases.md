@@ -175,8 +175,8 @@ Test Source|
 |Triggering Event|Player selects an unselected Mahjong tile
 |Description|The player selects a Mahjong tile
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game
-|Postconditions|Player is notified that they have selected a tile
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
+|Postconditions|1. Player is notified that they have selected a tile
 |Input|Player selects a tile
 |Output|Feedback is given to indicate that a tile has been selected
 |Normal Execution Path| 1. Player selects a tile<br>2. Tile is selected
@@ -190,13 +190,13 @@ Test Source|
 |Triggering Event|Player selects a selected Mahjong tile
 |Description|The player de-selects a Mahjong tile
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has submitted a tile
-|Postconditions|Player is notified that they have de-selected a tile
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has submitted a tile
+|Postconditions|1. Player is notified that they have de-selected a tile
 |Input|Player selects a tile
 |Output|Feedback is given to indicate that a tile has been de-selected
 |Normal Execution Path| 1. Player de-selects a tile<br>2. Tile is de-selected
 |Exception Path| 1. Tile is not currently selected by the player <br>&emsp;a. Tile is selected
-|Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile <br> 
+|Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile
 |Test Source||
 
 |Use Case Number||
@@ -205,13 +205,13 @@ Test Source|
 |Triggering Event|Player has selected two tiles
 |Description|Player has selected two tiles
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has selected two matching tiles
-|Postconditions|Player is notified of a correct match<br>Tiles are removed from the board
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two matching tiles
+|Postconditions|1. Player is notified of a correct match<br>2. Tiles are removed from the board
 |Input|Player selects two matching tiles
 |Output|Player is notified of a correct match<br>Tiles are removed from the gameboard
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
-|Exception Path| Player selects tiles that do not match<br>Player is not notified of a correct match
-|Test Description| Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
+|Exception Path|1. Player selects tiles that do not match<br>2. Player is not notified of a correct match
+|Test Description|1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
 |Test Source||
 
 |Use Case Number||
@@ -220,13 +220,13 @@ Test Source|
 |Triggering Event|Player selects two non-matching tiles
 |Description|Player selects two non-matching tiles and feedback is given that they are incorrect
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has selected two non-matching tiles
-|Postconditions|Player is notified of an incorrect match<br>Tiles are de-selected
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two non-matching tiles
+|Postconditions|1. Player is notified of an incorrect match<br>2. Tiles are de-selected
 |Input|Players selects two non-matching tiles
 |Output|Player is notified of an incorrect match<br>Tiles are de-selected
-|Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
-|Exception Path| 1.Player selects tiles that  match<br>2.Player is notified of a correct match<br>3.Tiles are removed
-|Test Description| Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
+|Normal Execution Path|1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
+|Exception Path|1.Player selects tiles that  match<br>2.Player is notified of a correct match<br>3.Tiles are removed
+|Test Description|1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source||
 
 |Use Case Number||
@@ -235,13 +235,13 @@ Test Source|
 |Triggering Event|The player has made three attempts without a match
 |Description|The player is notified they have gained access to a hint 
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
 |Postconditions|Feedback regarding the available hint is given
 |Input|Player makes a third consecutive incorrect match
 |Output|The player is notified they have gained access to a hint
-|Normal Execution Path| 1.Player makes three consecutive attempts without a match<br>2. Player is notified of an available hint
-|Exception Path| 1.Ep1<br>2.The player already has a hint available and cannot receive another
-|Test Description| 1.Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
+|Normal Execution Path| 1. Player makes three consecutive attempts without a match<br>2. Player is notified of an available hint
+|Exception Path| 1. EP1<br>2. The player already has a hint available and cannot receive another
+|Test Description| 1. Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source||
 
 |Use Case Number||
@@ -250,8 +250,8 @@ Test Source|
 |Triggering Event|Player requests a hint
 |Description|Player is shown a valid move
 |Participating Actors|Player
-|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>
-|Postconditions|The player is shown a valid move
+|Preconditions|1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
+|Postconditions|1. The player is shown a valid move
 |Input|Player selects hint option
 |Output|A matching set of selectable of tiles are indicated
 |Normal Execution Path| 1.Player requests hint<br>2. Hint is displayed
