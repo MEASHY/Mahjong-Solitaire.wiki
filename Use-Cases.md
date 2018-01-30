@@ -243,3 +243,18 @@ Test Source|
 |Exception Path| 1.Ep1<br>2.The player already has a hint available and cannot receive another
 |Test Description| 1.Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source||
+
+|Use Case Number||
+|---|---|
+|Use Case Name|Give Hint
+|Triggering Event|Player requests a hint
+|Description|Player is shown a valid move
+|Participating Actors|Player
+|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>
+|Postconditions|The player is shown a valid move
+|Input|Player selects hint option
+|Output|A matching set of selectable of tiles are indicated
+|Normal Execution Path| 1.Player requests hint<br>2. Hint is displayed
+|Exception Path| 1.EP2
+|Test Description| 1.Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
+|Test Source||
