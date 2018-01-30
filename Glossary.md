@@ -10,7 +10,7 @@
 
 <tr>
 	<td>Game</td>
-	<td> In a game of Mahjong, the Player must select matching Tiles on the Game Board to remove them and acumulate score. The game ends when the timer runs out, or all pieces have been matched.</td>
+	<td> In a game of Mahjong, the Player must select matching Tiles on the Game Board to remove them and accumulate score. The game ends when the timer runs out, or all pieces have been matched.</td>
 </tr>
 
 
@@ -21,14 +21,14 @@
 
 <tr>
 	<td>Game Lobby</td>
-	<td> A menu where to Player or Researcher can change settings related to the game, such as difficulty or Tilesets,
- and where they can choose to begin playing Mahjong.</td>
+	<td> A menu where the Researcher can change settings related to the game, such as difficulty or Tilesets,
+ and where the Player can choose to begin playing Mahjong.</td>
 </tr>
 
 
 <tr>
 	<td>Login Form</td>
-	<td> Where the user is prompted to enter their credentials before accessing the Game Lobby, so that actions can be tracked and identifiable.</td>
+	<td> Where the Player or Researcher are prompted to enter their credentials before accessing either the Game Lobby, so that actions can be tracked and identifiable, or the Researcher View.</td>
 </tr>
 
 <tr>
@@ -50,7 +50,7 @@
 
 <tr>
 	<td>Session</td>
-	<td> The period of time where the User is logged in and may play games or change settings.</td>
+	<td> The period of time where the Player is logged in and may play games or ask the Researcher to change settings.</td>
 </tr>
 
 <tr>
@@ -66,7 +66,7 @@
 
 <tr>
 	<td>Tileset</td>
-	<td> A set of Mahjong tiles which conform to a specific theme and color palette.</td>
+	<td> A set of Mahjong tiles which conform to a specific theme and color palette. This includes the feedback given to the player.</td>
 </tr>
 
 <tr>
