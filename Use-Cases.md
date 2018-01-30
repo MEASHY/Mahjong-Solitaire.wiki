@@ -175,9 +175,7 @@ Test Source|
 |Triggering Event|Player selects an unselected Mahjong tile
 |Description|The player selects a Mahjong tile
 |Participating Actors|Player
-|Preconditions|Server is available
-Player is logged in
-Player is currently in a game
+|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game
 |Postconditions|Player is notified that they have selected a tile
 |Input|Player selects a tile
 |Output|Feedback is given to indicate that a tile has been selected
@@ -192,14 +190,27 @@ Player is currently in a game
 |Triggering Event|Player selects a selected Mahjong tile
 |Description|The player de-selects a Mahjong tile
 |Participating Actors|Player
-|Preconditions|Server is available
-Player is logged in
-Player is currently in a game
-A tile is slected
+|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has submitted a tile
 |Postconditions|Player is notified that they have de-selected a tile
 |Input|Player selects a tile
 |Output|Feedback is given to indicate that a tile has been de-selected
 |Normal Execution Path| 1. Player de-selects a tile<br>2. Tile is de-selected
 |Exception Path| 1. Tile is not currently selected by the player <br>&emsp;a. Tile is selected
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile <br> 
+|Test Source||
+
+|Use Case Number||
+|---|---|
+|Use Case Name|Correct Tile Match
+|Triggering Event|Player has selected two tiles
+|Description|Player has selected two tiles
+|Participating Actors|Player
+|Preconditions|Server is available<br>Player is logged in<br>Player is currently in a game<br>Player has selected two matching tiles
+|Postconditions|Player is notified of a correct match<br>Tiles are removed from the board
+|Input|Player selects two matching tiles
+|Output|Player is notified of a correct match<br>Tiles are removed from the gameboard
+|Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
+|Exception Path| Player selects tiles that do not match<br>Player is not notified of a correct match
+|Test Description| Test that the player is notified of a correct match
+<br> 2. Test that the tiles are removed from the gameboard 
 |Test Source||
