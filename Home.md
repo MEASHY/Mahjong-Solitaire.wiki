@@ -5,7 +5,7 @@
 
 <body>
 <h2>Project Description: </h2>
-<p>Mahjong Solitaire is the project repository for CMPUT 401. Our clients are Christine Daum and Ken Yu. The objective of this project is to create Mahjong Solitaire game...</p>
+<p>Mahjong Solitaire is the project repository for CMPUT 401. Our clients are Christine Daum and Ken Yu. The objective of this project is to create Mahjong Solitaire game that will be used in research to help seniors with memory and retention.</p>
 
 <body>
 <h2>Project License: </h2>
