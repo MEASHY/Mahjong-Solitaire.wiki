@@ -15,11 +15,10 @@
 </tr>
 </table>
 
-## Use Cases
+## Template
 
-|Use Case Number||
+|||
 |---|---|
-|Use Case Name| 
 |Triggering Event| 
 |Description| 
 |Participating Actors| 
@@ -32,11 +31,30 @@
 |Test Description| 
 |Test Source| 
 
-&nbsp;
+## Use Cases
 
-|Use Case Number|1|
+1. [Select Mahjong Solitaire from UniCog Games](#1)
+2. [Player Login](#2)
+3. [Select Tileset](#3)
+4. [Select Difficulty Level](#4)
+5. [Begin A Game of Mahjong Solitaire](#5)
+6. [Cancel A Game of Mahjong Solitaire](#6)
+7. [Pause Timer](#7)
+8. [Resume Timer](#8)
+9. [Select Mahjong Tile](#9)
+10. [De-select Mahjong Tile](#10)
+11. [Correct Tile Match](#11)
+12. [Incorrect Tile Match](#12)
+13. [Notify Available Hint](#13)
+14. [Give Hint](#14)
+15. [Display Score](#15)
+16. [Researcher Login](#16)
+17. [View Statistics](#17)
+
+## 1. Select Mahjong Solitaire from UniCog Games
+
+|||
 |---|---|
-|Use Case Name| Select Mahjong Solitaire from UniCog Games
 |Triggering Event| Researcher decides to use Mahjong Solitaire
 |Description| The researcher selects Mahjong Solitaire and is led to the game
 |Participating Actors| Researcher
@@ -49,11 +67,10 @@ Exception Path| 1. EP1
 Test Description| 1. Test to make sure that the redirection is fine with every iteration
 Test Source| 
 
-&nbsp;
+## 2. Player Login
 
-|Use Case Number|2|
+|||
 |---|---|
-|Use Case Name| Player Login
 |Triggering Event| Researcher has selected Mahjong Solitaire in UniCog game set
 |Description| Logs a player into the system and creates a game session
 |Participating Actors| Player, Researcher
@@ -66,11 +83,10 @@ Test Source|
 |Test Description| 1. Test that player credentials are validated correctly <br>2. Test that the player is moved to the game lobby
 |Test Source| 
 
-&nbsp;
+## 3. Select Tileset
 
-|Use Case Number|3|
+|||
 |---|---|
-|Use Case Name| Select Tileset
 |Triggering Event| Researcher selects a tileset suitable for the player
 |Description| Selects a tileset for use in the Mahjong session
 |Participating Actors| Researcher
@@ -83,11 +99,10 @@ Test Source|
 |Test Description| 1. Test that the tileset changes after selection
 |Test Source| 
 
-&nbsp;
+## 4. Select Difficulty Level
 
-|Use Case Number|4|
+|||
 |---|---|
-|Use Case Name| Select Difficulty Level
 |Triggering Event| Researcher selects an appropriate difficulty level for the player
 |Description| The difficulty of the Mahjong game is determined
 |Participating Actors| Researcher
@@ -100,11 +115,10 @@ Test Source|
 |Test Description| 1. Test that after selection, the difficulty of the Mahjong game is changed
 |Test Source| 
 
-&nbsp;
+## 5. Begin A Game of Mahjong Solitaire
 
-|Use Case Number|5|
+|||
 |---|---|
-|Use Case Name| Begin A Game of Mahjong Solitaire
 |Triggering Event| Player is ready to begin a game of Mahjong Solitaire
 |Description| The player confirms they are ready to begin the game
 |Participating Actors| Player
@@ -117,11 +131,10 @@ Test Source|
 |Test Description| 1. Test that when the player indicates to begin the game, the game begins
 |Test Source| 
 
-&nbsp;
+## 6. Cancel A Game of Mahjong Solitaire
 
-|Use Case Number|6|
+|||
 |---|---|
-|Use Case Name| Cancel A Game of Mahjong Solitaire
 |Triggering Event| Researcher chooses to cancel the Mahjong game
 |Description| Voids the Mahjong game
 |Participating Actors| Player, Researcher
@@ -134,11 +147,10 @@ Test Source|
 |Test Description| 1. Test that the timer is rolled back to before the game began <br>2. Test that the player is returned to the game lobby
 |Test Source| 
 
-&nbsp;
+## 7. Pause Timer
 
-|Use Case Number|7|
+|||
 |---|---|
-|Use Case Name| Pause Timer
 |Triggering Event| A Mahjong game ends
 |Description| At the end of a Mahjong game, pause a non-visible timer
 |Participating Actors| Player
@@ -151,11 +163,10 @@ Test Source|
 |Test Description| 1. Test if the timer has paused in the background <br>2. Test that the timer will conclude the session when it runs down
 |Test Source| 
 
-&nbsp;
+## 8. Resume Timer
 
-|Use Case Number|8|
+|||
 |---|---|
-|Use Case Name| Resume Timer
 |Triggering Event| A Mahjong game begins
 |Description| At the beginning of a Mahjong game, resume a non-visible timer
 |Participating Actors| Player
@@ -168,11 +179,10 @@ Test Source|
 |Test Description| 1. Test if the timer has resumed in the background <br>2. Test that the timer will conclude the session when it runs down
 |Test Source| 
 
-&nbsp;
+## 9. Select Mahjong Tile
 
-|Use Case Number|9|
+|||
 |---|---|
-|Use Case Name| Select Mahjong Tile
 |Triggering Event| Player selects an unselected Mahjong tile
 |Description| The player selects a Mahjong tile
 |Participating Actors| Player
@@ -185,11 +195,10 @@ Test Source|
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it <br> 4. Test that the player is notified that they were unable to select an unselectable tile
 |Test Source| 
 
-&nbsp;
+## 10. De-select Mahjong Tile
 
-|Use Case Number|10|
+|||
 |---|---|
-|Use Case Name| De-select Mahjong Tile
 |Triggering Event| Player selects a selected Mahjong tile
 |Description| The player de-selects a Mahjong tile
 |Participating Actors| Player
@@ -202,11 +211,10 @@ Test Source|
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile
 |Test Source| 
 
-&nbsp;
+## 11. Correct Tile Match
 
-|Use Case Number|11|
+|||
 |---|---|
-|Use Case Name| Correct Tile Match
 |Triggering Event| Player has selected two tiles
 |Description| Player has selected two tiles
 |Participating Actors| Player
@@ -219,11 +227,10 @@ Test Source|
 |Test Description| 1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
 |Test Source| 
 
-&nbsp;
+## 12. Incorrect Tile Match
 
-|Use Case Number|12|
+|||
 |---|---|
-|Use Case Name| Incorrect Tile Match
 |Triggering Event| Player selects two non-matching tiles
 |Description| Player selects two non-matching tiles and feedback is given that they are incorrect
 |Participating Actors| Player
@@ -236,11 +243,10 @@ Test Source|
 |Test Description| 1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source| 
 
-&nbsp;
+## 13. Notify Available Hint
 
-|Use Case Number|13|
+|||
 |---|---|
-|Use Case Name| Notify Available Hint
 |Triggering Event| The player has made three attempts without a match
 |Description| The player is notified they have gained access to a hint 
 |Participating Actors| Player
@@ -253,11 +259,10 @@ Test Source|
 |Test Description| 1. Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source| 
 
-&nbsp;
+## 14. Give Hint
 
-|Use Case Number|14|
+|||
 |---|---|
-|Use Case Name| Give Hint
 |Triggering Event| Player requests a hint
 |Description| Player is shown a valid move
 |Participating Actors| Player
@@ -270,11 +275,10 @@ Test Source|
 |Test Description| 1. Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
 |Test Source| 
 
-&nbsp;
+## 15. Display Score
 
-|Use Case Number|15|
+|||
 |---|---|
-|Use Case Name| Display Score
 |Triggering Event| Player has finished a game and would like to know how they performed
 |Description| Show the player their overall score of the game that just finished
 |Participating Actors| Player
@@ -287,11 +291,10 @@ Test Source|
 |Test Description| 1. Test that when the game is completed, the correct score is displayed<br>2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
 |Test Source| 
 
-&nbsp;
+## 16. Researcher Login
 
-|Use Case Number|16|
+|||
 |---|---|
-|Use Case Name| Researcher Login
 |Triggering Event| Researcher would like to log into their researcher account to view data
 |Description| Logs a researcher into the system
 |Participating Actors| Researcher
@@ -304,11 +307,10 @@ Test Source|
 |Test Description| 1. Test that the researcher credentials are validated correctly <br>2. Test that the researcher is redirected to the researcher view 
 |Test Source| 
 
-&nbsp;
+## 17. View Statistics
 
-|Use Case Number|17|
+|||
 |---|---|
-|Use Case Name| View Statistics
 |Triggering Event| Researcher would like to view the statistics obtained from the game data and participants.
 |Description| Store how information about tile de-selections for researchers
 |Participating Actors| Researcher
