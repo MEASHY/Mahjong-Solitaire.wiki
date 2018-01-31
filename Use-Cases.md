@@ -32,6 +32,8 @@
 |Test Description| 
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|1|
 |---|---|
 |Use Case Name| Select Mahjong Solitaire from UniCog Games
@@ -46,6 +48,8 @@ Normal Execution Path| 1. Go to UniCog games <br>2. Select Mahjong from UniCog g
 Exception Path| 1. EP1
 Test Description| 1. Test to make sure that the redirection is fine with every iteration
 Test Source| 
+
+&nbsp;
 
 |Use Case Number|2|
 |---|---|
@@ -62,6 +66,8 @@ Test Source|
 |Test Description| 1. Test that player credentials are validated correctly <br>2. Test that the player is moved to the game lobby
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|3|
 |---|---|
 |Use Case Name| Select Tileset
@@ -76,6 +82,8 @@ Test Source|
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the tileset changes after selection
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|4|
 |---|---|
@@ -92,6 +100,8 @@ Test Source|
 |Test Description| 1. Test that after selection, the difficulty of the Mahjong game is changed
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|5|
 |---|---|
 |Use Case Name| Begin A Game of Mahjong Solitaire
@@ -106,6 +116,8 @@ Test Source|
 |Exception Path| 1. EP1
 |Test Description| 1. Test that when the player indicates to begin the game, the game begins
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|6|
 |---|---|
@@ -122,6 +134,8 @@ Test Source|
 |Test Description| 1. Test that the timer is rolled back to before the game began <br>2. Test that the player is returned to the game lobby
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|7|
 |---|---|
 |Use Case Name| Pause Timer
@@ -136,6 +150,8 @@ Test Source|
 |Exception Path| N/A
 |Test Description| 1. Test if the timer has paused in the background <br>2. Test that the timer will conclude the session when it runs down
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|8|
 |---|---|
@@ -152,6 +168,8 @@ Test Source|
 |Test Description| 1. Test if the timer has resumed in the background <br>2. Test that the timer will conclude the session when it runs down
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|9|
 |---|---|
 |Use Case Name| Select Mahjong Tile
@@ -166,6 +184,8 @@ Test Source|
 |Exception Path| 1. Tile is not currently selectable by the player <br>&emsp;a. Tile is not selected <br>&emsp;b. Feedback is given to indicate the tile cannot be selected
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it <br> 4. Test that the player is notified that they were unable to select an unselectable tile
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|10|
 |---|---|
@@ -182,6 +202,8 @@ Test Source|
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|11|
 |---|---|
 |Use Case Name| Correct Tile Match
@@ -196,6 +218,8 @@ Test Source|
 |Exception Path| 1. Player selects tiles that do not match<br>2. Player is not notified of a correct match
 |Test Description| 1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|12|
 |---|---|
@@ -212,6 +236,8 @@ Test Source|
 |Test Description| 1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|13|
 |---|---|
 |Use Case Name| Notify Available Hint
@@ -226,6 +252,8 @@ Test Source|
 |Exception Path| 1. EP1<br>2. The player already has a hint available and cannot receive another
 |Test Description| 1. Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|14|
 |---|---|
@@ -242,6 +270,8 @@ Test Source|
 |Test Description| 1. Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|15|
 |---|---|
 |Use Case Name| Display Score
@@ -257,6 +287,8 @@ Test Source|
 |Test Description| 1. Test that when the game is completed, the correct score is displayed<br>2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
 |Test Source| 
 
+&nbsp;
+
 |Use Case Number|16|
 |---|---|
 |Use Case Name| Researcher Login
@@ -271,6 +303,8 @@ Test Source|
 |Exception Path| 1. Login incorrect <br>&emsp;a. Login information is incorrect <br>&emsp;b. Researcher is redirected to the login screen with an error indicating that there are no matching credentials <br>2. EP1
 |Test Description| 1. Test that the researcher credentials are validated correctly <br>2. Test that the researcher is redirected to the researcher view 
 |Test Source| 
+
+&nbsp;
 
 |Use Case Number|17|
 |---|---|
