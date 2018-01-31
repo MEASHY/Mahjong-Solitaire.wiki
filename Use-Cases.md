@@ -271,7 +271,7 @@ Test Source|
 |Input| Player selects hint option
 |Output| A matching set of selectable of tiles are indicated
 |Normal Execution Path| 1. Player requests hint<br>2. Hint is displayed
-|Exception Path| 1.EP2
+|Exception Path| 1. EP2
 |Test Description| 1. Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
 |Test Source| 
 
@@ -283,7 +283,7 @@ Test Source|
 |Description| Show the player their overall score of the game that just finished
 |Participating Actors| Player
 |Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player has completed a game
-|Postconditions| Score of the previously played game is displayed on the scree
+|Postconditions| 1. Score of the previously played game is displayed on the scree
 |Input| A completed game of Mahjong
 |Output| Score of the previously played game is displayed
 |Normal Execution Path| 1. Player finishes game<br>2. Score is displayed on the screen
