@@ -223,7 +223,7 @@ Test Source|
 |Input| Player selects two matching tiles
 |Output| Player is notified of a correct match<br>Tiles are removed from the gameboard
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
-|Exception Path| 1. Player selects tiles that do not match<br>2. Player is not notified of a correct match
+|Exception Path| 1. Player selects tiles that do not match<br>&emsp;a. Player is not notified of a correct match
 |Test Description| 1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
 |Test Source| 
 
