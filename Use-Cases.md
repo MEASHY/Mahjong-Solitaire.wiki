@@ -287,7 +287,7 @@ Test Source|
 |Input| A completed game of Mahjong
 |Output| Score of the previously played game is displayed
 |Normal Execution Path| 1. Player finishes game<br>2. Score is displayed on the screen
-|Exception Path| 1. EP1 (Alternate path)<br>&emsp;a. Player finishes game<br>&emsp;b. Pushing of data is failed and reported on screen.
+|Exception Path| 1. EP1 (Alternate path)<br>&emsp;a. Player finishes game<br>&emsp;b. Pushing of data is failed and reported on screen
 |Test Description| 1. Test that when the game is completed, the correct score is displayed<br>2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
 |Test Source| 
 
@@ -311,7 +311,7 @@ Test Source|
 
 |||
 |---|---|
-|Triggering Event| Researcher would like to view the statistics obtained from the game data and participants.
+|Triggering Event| Researcher would like to view the statistics obtained from the game data and participants
 |Description| Store how information about tile de-selections for researchers
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available<br>2. Researcher is logged in
