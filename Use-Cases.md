@@ -239,7 +239,7 @@ Test Source|
 |Input| Players selects two non-matching tiles
 |Output| Player is notified of an incorrect match<br>Tiles are de-selected
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
-|Exception Path| 1. Player selects tiles that  match<br>2. Player is notified of a correct match<br>3. Tiles are removed
+|Exception Path| 1. Player selects tiles that  match<br>&emsp;a. Player is notified of a correct match<br>&emsp;b. Tiles are removed
 |Test Description| 1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source| 
 
