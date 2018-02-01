@@ -1,2 +1,1 @@
-*Insert image here*
-<br>*Provide description of functionalities supported by each screen*
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Sprint%201/CMPUT%20401%20-%20Navigational%20Diagram.png)
