@@ -9,9 +9,9 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi
+* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi, Mashura (TA Consultant)
 
-## Meeting Notes - Questions for Mashura (TA Consultant)
+## Meeting Notes - Questions for TA
 
 ### Sprint 1 Requirements and Expectations
 
