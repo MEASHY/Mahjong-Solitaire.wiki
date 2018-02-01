@@ -56,7 +56,13 @@
 	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player
         <br> A participant who is playing the game, and has their performance monitored and rated.</td>
 </tr>
+</table>
 
+## R
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 <tr>
 	<td>Researcher</td>
 	<td>A participant who is not playing the game, but is collecting and observing the performance data of the players.</td>
@@ -67,7 +73,13 @@
 	<td>Researcher View</td>
 	<td> The information and statistics which are specifically available to the researchers, such as player statistics.</td>
 </tr>
+</table>
 
+## S
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 <tr>
 	<td>Session</td>
 	<td> The period of time where the Player is logged in and may play games or ask the Researcher to change settings.</td>
@@ -78,6 +90,13 @@
 	<td> "A regularly interacting or interdependent group of items forming a unified whole" <br>
         https://www.merriam-webster.com/dictionary/system</td>
 </tr>
+</table>
+
+## T
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 
 <tr>
 	<td>Tile (Mahjong)</td>
@@ -88,6 +107,13 @@
 	<td>Tileset</td>
 	<td> A set of Mahjong tiles which conform to a specific theme and color palette. This includes the feedback given to the player.</td>
 </tr>
+</table>
+
+## U
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 
 <tr>
 	<td>UniCog</td>
