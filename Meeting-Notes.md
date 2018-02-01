@@ -1,5 +1,5 @@
-[Group Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Group-Meetings)
+[January 22, 2018](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-22,-2018)
 
-[TA Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/TA-Meetings)
+[January 26, 2018](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
 
-[Client Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meetings)
+[January 30, 2018](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-30,-2018)
