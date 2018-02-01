@@ -1,6 +1,5 @@
-<h2>Group Meetings</h2>
+[Group Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Group-Meetings)
 
-<h2>TA Meetings </h2>
+[TA Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/TA-Meetings)
 
-<h2>Client Meetings </h2>
-<a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes">January 22, 2018
+[Client Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Client-Meetings)
