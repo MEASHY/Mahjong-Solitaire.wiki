@@ -64,6 +64,8 @@
 **4. How should we format the Test Source entry in our Use Cases?**
 * _One you implemented it, you have to add a link to the test that you have created_
 
+Once we have the issue tracker, our TA will be questioning us about our progress with the issues that we have created within the tracker.
+
 [Return to Top](#table-of-contents)
 
 ## To-Dos
