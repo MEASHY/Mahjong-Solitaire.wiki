@@ -1,1 +1,1 @@
-[January 22, 2018](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22-Notes)
+[January 22, 2018](https://github.com/MEASHY/Mahjong-Solitaire/wiki/January-22,-2018)
