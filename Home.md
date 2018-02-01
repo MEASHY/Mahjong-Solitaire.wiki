@@ -5,7 +5,7 @@
 
 <body>
 <h2>Project Description: </h2>
-<p>Mahjong Solitaire is a project repository for the University of Alberta's CMPUT 401 course. Our clients are Christine Daum and Ken Yu. The objective of this project is to create Mahjong Solitaire game that will be used to aid researchers in their study of memory retention in seniors.</p>
+<p>Mahjong Solitaire is a project for the University of Alberta's CMPUT 401 course. Our clients are Christine Daum and Ken Yu. The objective of this project is to create a Mahjong Solitaire game that will be used to aid researchers in their study of memory retention in seniors.</p>
 
 <body>
 <h2>Project License: </h2>
