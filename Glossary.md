@@ -30,12 +30,26 @@
 	<td> A menu where the Researcher can change settings related to the game, such as difficulty or Tilesets,
  and where the Player can choose to begin playing Mahjong.</td>
 </tr>
+</table>
 
 
+## L
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 <tr>
 	<td>Login Form</td>
 	<td> Where the Player or Researcher are prompted to enter their credentials before accessing either the Game Lobby, so that actions can be tracked and identifiable, or the Researcher View.</td>
 </tr>
+</table>
+
+
+## P
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
 
 <tr>
 	<td>Player</td>
