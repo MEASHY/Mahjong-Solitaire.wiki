@@ -8,6 +8,7 @@
 	<td> A screen where the Player's performance is displayed as a score after a game of Mahjong, and they are given the option to play another game, change settings, or exit.</td>
 </tr>
 </table>
+
 ## G
 <table>
 	<tr>
