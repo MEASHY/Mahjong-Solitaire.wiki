@@ -122,16 +122,5 @@
 
 </table>
 
-<table>
-	<tr>
-		<th align="left">Function</th><th align="left">Definition</th>
-	</tr>
-<tr>
-<tr>
-	<td>N/A</td>
-	<td>N/A</td>
-</tr>
-</table>
-
 ## **Competitors**
 [Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online. However, it does not guarantee solvability. 
