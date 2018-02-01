@@ -200,7 +200,7 @@ Test Source|
 |Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two matching tiles
 |Postconditions| 1. Player is notified of a correct match<br>2. Tiles are removed from the board
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
-|Exception Path| 1. Player selects tiles that do not match<br>&emsp;a. Player is not notified of a correct match
+|Exception Path| N/A
 |Test Description| 1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
 |Test Source| 
 
@@ -214,7 +214,7 @@ Test Source|
 |Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two non-matching tiles
 |Postconditions| 1. Player is notified of an incorrect match<br>2. Tiles are de-selected
 |Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
-|Exception Path| 1. Player selects tiles that  match<br>&emsp;a. Player is notified of a correct match<br>&emsp;b. Tiles are removed
+|Exception Path| N/A
 |Test Description| 1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
 |Test Source| 
 
