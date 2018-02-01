@@ -123,4 +123,5 @@
 </table>
 
 ## **Competitors**
-[Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online. However, it does not guarantee solvability. 
+
+- [Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online. However, it does not guarantee solvability. Also, while it exists primarily for the entertainment of the players, our project's primary purpose is to assist researchers studying memory retention in seniors.
