@@ -16,7 +16,7 @@
 
 * Members In Attendance: Adam, Eddy, Hayden, Stuart, YiJi
 
-## Meeting Notes
+## Meeting Notes - Client
 
 ### Opening Questions and Discussions
 
