@@ -1,1 +1,1 @@
-![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Sprint%201/Mahjong%20UML.png)
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Mahjong%20UML.png)
