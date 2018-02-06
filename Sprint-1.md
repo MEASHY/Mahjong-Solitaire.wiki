@@ -1,0 +1,5 @@
+- [Use Cases](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
+- [UI Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
+- [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-1))
+- [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates-(Sprint-1))
+- [Source Code](https://github.com/MEASHY/Mahjong-Solitaire/tree/54168e57b8217b1951a68fdf1d4099f3afca6f02)
