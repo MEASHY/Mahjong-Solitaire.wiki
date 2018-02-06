@@ -1,1 +1,1 @@
-![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Sprint%201/CMPUT%20401%20-%20Navigational%20Diagram.png)
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Sprint%201/Navigational%20Diagram.png)
