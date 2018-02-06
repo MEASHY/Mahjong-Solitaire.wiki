@@ -20,6 +20,8 @@
     * It’s built on top of SQLite - a naive implementation
     * We would have to do some hacky implementation
 
+[Return to Top](#table-of-contents)
+
 ### Victor's Advice
 
 * Victor’s suggestion is to build an API by ourselves
