@@ -1,21 +1,33 @@
 [Home](https://github.com/MEASHY/Mahjong-Solitaire/wiki)
-- [Current Sprint](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Current-Sprint)
+
+- **Current Sprint**
     - [Use Cases](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases)
     - [UI Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram)
     - [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram)
     - [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates)
     - [Source Code](https://github.com/MEASHY/Mahjong-Solitaire)
-- [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Sprint-1)
-    - [Use Cases](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
-    - [UI Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
-    - [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-1))
-    - [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates-(Sprint-1))
-    - [Source Code](https://github.com/MEASHY/Mahjong-Solitaire/tree/54168e57b8217b1951a68fdf1d4099f3afca6f02)
+
+- **Completed Sprints**
+    - Use Cases
+        - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
+    - UI Diagram
+        - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
+    - UML Class Diagram
+        - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-1))
+    - Release Dates
+        - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates-(Sprint-1))
+    - Source Code
+        - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/tree/54168e57b8217b1951a68fdf1d4099f3afca6f02)
+
 - [Reminders and Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings)
 - [Glossary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Glossary)
-- [Meeting Notes](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes)
-    - [January 22, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-22,-2018)
-    - [January 26, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
-    - [January 31, 2018 (402, TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-31,-2018)
-    - [February 1, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-1,-2018)
+
+- **Meeting Notes**
+    - Sprint 1
+        - [January 22, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-22,-2018)
+        - [January 26, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
+        - [January 31, 2018 (402, TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-31,-2018)
+        - [February 1, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-1,-2018)
+    - Sprint 2
+
 - [Grades](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Grades)
