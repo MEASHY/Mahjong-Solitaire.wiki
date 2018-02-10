@@ -1,0 +1,6 @@
+- Sprint 1
+    - [Jan. 22, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-22,-2018)
+    - [Jan. 26, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
+    - [Jan. 31, 2018 (402, TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-31,-2018)
+    - [Feb. 1, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-1,-2018)
+- Sprint 2
