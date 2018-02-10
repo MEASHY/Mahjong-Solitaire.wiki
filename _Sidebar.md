@@ -28,6 +28,7 @@
         - [Jan. 26, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
         - [Jan. 31, 2018 (402, TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-31,-2018)
         - [Feb. 1, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-1,-2018)
+        - [Feb. 2, 2018 (TA Demo)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-2,-2018)
     - Sprint 2
 
 - [Grades](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Grades)
