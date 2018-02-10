@@ -254,7 +254,7 @@ Test Source|
 |Description| Show the player their overall score of the game that just finished
 |Participating Actors| Player
 |Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player has completed a game
-|Postconditions| 1. Score of the previously played game is displayed on the scree
+|Postconditions| 1. Score of the previously played game is displayed on the screen
 |Normal Execution Path| 1. Player finishes game<br>2. Score is displayed on the screen
 |Exception Path| 1. EP1 (Alternate path)<br>&emsp;a. Player finishes game<br>&emsp;b. Pushing of data is failed and reported on screen
 |Test Description| 1. Test that when the game is completed, the correct score is displayed<br>2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
