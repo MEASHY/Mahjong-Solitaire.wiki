@@ -22,7 +22,7 @@
 - [Reminders and Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings)
 - [Glossary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Glossary)
 
-- **Meeting Notes**
+- [Meeting Notes](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes)
     - Sprint 1
         - [Jan. 22, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-22,-2018)
         - [Jan. 26, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-January-26,-2018)
