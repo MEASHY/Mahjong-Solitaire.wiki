@@ -10,7 +10,7 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi, Alex (402 Consultant), Mashura (TA Consultant)
+* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi, Alex (402 Consultant), Mashrura (TA Consultant)
 
 ## Meeting Notes - 402 Consultant (TA not present)
 
