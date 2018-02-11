@@ -5,3 +5,7 @@
     - [Feb. 1, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-1,-2018)
     - [Feb. 2, 2018 (TA Demo)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-2,-2018)
 - Sprint 2
+    - [Feb. 7, 2018 (Team)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-7,-2018-(Team))
+    - [Feb. 7, 2018 (Professor)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-7,-2018-(Professor))
+    - [Feb. 8, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-8,-2018)
+    - [Feb. 9, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-9,-2018)
