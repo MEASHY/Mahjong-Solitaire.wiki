@@ -9,7 +9,7 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi, Mashura (TA Consultant)
+* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi, Mashrura (TA Consultant)
 
 ## Meeting Notes - Questions for TA
 
