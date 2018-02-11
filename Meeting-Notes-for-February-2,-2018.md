@@ -9,7 +9,7 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Stuart, Mashura (TA Consultant)
+* Members In Attendance: Adam, Eddy, Hayden, Stuart, Mashrura (TA Consultant)
 * Late Attendance: Malcolm, YiJi
 
 ## Meeting Notes - Sprint 1 Demo with the TA
