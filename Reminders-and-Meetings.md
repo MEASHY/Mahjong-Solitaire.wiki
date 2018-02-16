@@ -2,7 +2,7 @@
 
 1. **Thoroughly comment your code so that you don't waste everyone's time.** If you need to, comment the code line by line so that someone else who is looking at your code can understand what is happening. 
 
-2. When making a committing your code and when making a pull request, make the description something **meaningful**. Write the message so that anyone who is looking at that request can understand what you have completed.
+2. When committing your code and when making a pull request, make the description something **meaningful**. Write the message so that anyone who is looking at that request can understand what you have completed.
 
 ## Group Meeting Locations
 
