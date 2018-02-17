@@ -6,6 +6,7 @@
     - [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram)
     - [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates)
     - [Source Code](https://github.com/MEASHY/Mahjong-Solitaire)
+    - [Mahjong Algorithm](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Mahjong-Algorithm)
 
 - **Completed Sprints**
     - Use Cases
