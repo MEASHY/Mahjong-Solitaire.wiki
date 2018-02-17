@@ -4,6 +4,8 @@
 
 2. When committing your code and when making a pull request, make the description something **meaningful**. Write the message so that anyone who is looking at that request can understand what you have completed.
 
+3. When you have finished a functionality, **do not** write your own test cases for it. Ask someone else to write the test cases since they may catch something that you might not. If everyone else is busy, then you can write your own test cases, but make sure to get someone to check them over after.
+
 ## Group Meeting Locations
 
 Group meetings have been scheduled for the rest of the semester according to our team's availability and the class schedule posted on eClass.
