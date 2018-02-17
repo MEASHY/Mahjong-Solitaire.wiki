@@ -4,7 +4,7 @@
 |------|
 [Attendance](#attendance)
 [About UniCog](#about-unicog)
-[The Database](the-database)
+[The Database](#the-database)
 [The App Folder](#the-app-folder)
 
 ## Attendance
