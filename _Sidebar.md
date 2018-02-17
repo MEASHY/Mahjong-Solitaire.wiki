@@ -19,6 +19,7 @@
     - Source Code
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/tree/54168e57b8217b1951a68fdf1d4099f3afca6f02)
 
+- [Coding Standards](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards)
 - [Reminders and Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings)
 - [Glossary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Glossary)
 
