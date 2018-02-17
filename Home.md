@@ -13,9 +13,9 @@
 
 <body>
 <h2>Team Logistics: </h2>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards">Coding Standards
 <p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings">Reminders and Meetings
 <p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes">Meeting Notes
-
 
 <body>
 <footer>
