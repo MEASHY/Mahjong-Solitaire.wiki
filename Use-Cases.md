@@ -300,158 +300,158 @@ There is currently no way for us to prevent the player from clicking the quit bu
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| Player has selected two tiles
-|Description| Player has selected two tiles
+|Priority| MVP
+|Estimated Time| 6 hours
+|Triggering Event| Player selects two matching tiles
+|Description| Player selects two matching tiles and feedback is given that they are correct
 |Participating Actors| Player
-|Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two matching tiles
-|Postconditions| 1. Player is notified of a correct match<br>2. Tiles are removed from the board
-|Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second matching tile<br>3. Player is notified of a correct match<br>4. Both tiles are removed from the gameboard
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Postconditions| 1. Player is notified of a correct match <br> 2. Tiles are removed from the board
+|Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second matching tile <br> 3. Player is notified of a correct match <br> 4. The tiles are removed from the gameboard
 |Exception Path| N/A
-|Test Description| 1. Test that the player is notified of a correct match<br>2. Test that the tiles are removed from the gameboard 
+|Test Description| 1. Test that the player is notified of a correct match <br> 2. Test that the tiles are removed from the gameboard 
 |Test Source| 
 
 ## 17. Incorrect Tile Match
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
+|Priority| MVP
+|Estimated Time| 6 hours
 |Triggering Event| Player selects two non-matching tiles
 |Description| Player selects two non-matching tiles and feedback is given that they are incorrect
 |Participating Actors| Player
-|Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game<br>4. Player has selected two non-matching tiles
-|Postconditions| 1. Player is notified of an incorrect match<br>2. Tiles are de-selected
-|Normal Execution Path| 1. Player selects a tile<br>2. Player selects a second non-matching tile<br>3. Player is notified of an incorrect match<br>4. Both tiles are de-selected
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Postconditions| 1. Player is notified of an incorrect match <br> 2. First selected tile is deselected
+|Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second non-matching tile <br> 3. Player is notified of an incorrect match <br> 4. First selected tile is deselected
 |Exception Path| N/A
-|Test Description| 1. Test that the player is notified of an incorrect match<br>2. Test that the tiles are de-selected 
+|Test Description| 1. Test that the player is notified of an incorrect match <br> 2. Test that the first selected tile is de-selected
 |Test Source| 
 
 ## 18. Notify Available Hint
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| The player has made three attempts without a match
-|Description| The player is notified they have gained access to a hint 
+|Priority| MVP
+|Estimated Time| 6 hours
+|Triggering Event| Player has made three consecutive failed tile selections
+|Description| Player is notified they have gained access to a hint
 |Participating Actors| Player
-|Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
 |Postconditions| 1. Feedback regarding the available hint is given
-|Normal Execution Path| 1. Player makes three consecutive attempts without a match<br>2. Player is notified of an available hint
-|Exception Path| 1. EP1<br>2. The player already has a hint available and cannot receive another
-|Test Description| 1. Test if notification is displayed on third attempt after a non-match<br>2. Test that extra hints are not given if the player chooses not to use the hint 
+|Normal Execution Path| 1. Player makes three consecutive failed tile selections <br> 2. Player is notified of an available hint
+|Exception Path| 1. EP1 <br> 2. EP5
+|Test Description| 1. Test if notification is displayed on third failed tile selection <br> 2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source| 
 
 ## 19. Give Hint
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
+|Priority| MVP
+|Estimated Time| 6 hours
 |Triggering Event| Player requests a hint
-|Description| Player is shown a valid move
+|Description| Player is shown a valid move after requesting a hint
 |Participating Actors| Player
-|Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player is currently in a game
-|Postconditions| 1. The player is shown a valid move
-|Normal Execution Path| 1. Player requests hint<br>2. Hint is displayed
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game <br> 4. Player has made three consecutive failed tile selections ([UC18](#18-notify-available-hint)) <br> 5. A hint is available
+|Postconditions| 1. Player is shown a valid move
+|Normal Execution Path| 1. Player requests hint <br> 2. Hint is displayed
 |Exception Path| 1. EP2
-|Test Description| 1. Test that a valid move is given when requested<br>2. Test that a hint is no longer available to the user immediately after giving one 
+|Test Description| 1. Test that a valid move is given when requested <br> 2. Test that a hint is no longer available to the player immediately after giving one 
 |Test Source| 
 
 ## 20. Notify Available Shuffle
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| 
-|Description| 
-|Participating Actors| 
-|Preconditions| 
-|Postconditions| 
-|Normal Execution Path| 
-|Exception Path| 
-|Test Description| 
+|Priority| MVP
+|Estimated Time| 8 hours
+|Triggering Event| Player has reached a dead game state
+|Description| Player has reached a state of the game where no more moves are possible, so they are given the chance to shuffle the game
+|Participating Actors| Player
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Postconditions| 1. Feedback regarding the available game shuffle is given <br> 2. The game is locked or some other feedback is given indicating that there are no more possible matches
+|Normal Execution Path| 1. Player correctly matches two tiles <br> 2. No more correct matches are possible <br> 3. Player is notified of an available shuffle
+|Exception Path| 1. EP1 <br> 2. EP5
+|Test Description| 1. Test if notification is displayed on reaching a dead game state <br> 2. Test that proper feedback indicating no more matches are possible is given
 |Test Source| 
 
 ## 21. Shuffle Game
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| 
-|Description| 
-|Participating Actors| 
-|Preconditions| 
-|Postconditions| 
-|Normal Execution Path| 
-|Exception Path| 
-|Test Description| 
+|Priority| MVP
+|Estimated Time| 6 hours
+|Triggering Event| Player requests a game shuffle
+|Description| The tiles in the game are shuffled into a new (solvable/random?) configuration after the player requests a shuffle
+|Participating Actors| Player
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game <br> 4. Player has reached a dead game state ([UC20](#20-notify-available-shuffle)) <br> 5. A shuffle is available
+|Postconditions| 1. The tiles in the game are shuffled into a new (solvable/random?) configuration
+|Normal Execution Path| 1. Player requests shuffle <br> 2. Game tiles are shuffled
+|Exception Path| 1. EP2
+|Test Description| 1. Test that the game is shuffled when requested <br> 2. Test that a shuffle is no longer available to the user immediately after doing one
 |Test Source| 
 
 ## 22. Display Score
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| Player has finished a game and would like to know how they performed
+|Priority| MVP
+|Estimated Time| 6 hours
+|Triggering Event| Player has finished a game
 |Description| Show the player their overall score of the game that just finished
 |Participating Actors| Player
-|Preconditions| 1. Server is available<br>2. Player is logged in<br>3. Player has completed a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player has completed a game <br> 4. Game is concluded
 |Postconditions| 1. Score of the previously played game is displayed on the screen
-|Normal Execution Path| 1. Player finishes game<br>2. Score is displayed on the screen
-|Exception Path| 1. EP1 (Alternate path)<br>&emsp;a. Player finishes game<br>&emsp;b. Pushing of data is failed and reported on screen
-|Test Description| 1. Test that when the game is completed, the correct score is displayed<br>2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
+|Normal Execution Path| 1. Player finishes game <br> 2. Score is displayed on the screen
+|Exception Path| 1. EP1A
+|Test Description| 1. Test that when the game is completed, the correct score is displayed <br> 2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
 |Test Source| 
 
 ## 23. Researcher Login
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| Researcher would like to log into their researcher account to view data
+|Priority| MVP
+|Estimated Time| 10 hours
+|Triggering Event| Researcher selects the Researcher Login button on the main screen
 |Description| Logs a researcher into the system
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
 |Postconditions| 1. Researcher is redirected to researcher view in the web application
-|Normal Execution Path| 1. Researcher fills out login form <br>2. Researcher submits login form <br>3. Researcher is redirected to the researcher view of the game
-|Exception Path| 1. Login incorrect <br>&emsp;a. Login information is incorrect <br>&emsp;b. Researcher is redirected to the login screen with an error indicating that there are no matching credentials <br>2. EP1
-|Test Description| 1. Test that the researcher credentials are validated correctly <br>2. Test that the researcher is redirected to the researcher view 
+|Normal Execution Path| 1. Researcher is redirected to a login page <br> 2. Researcher fills out their ID and password <br> 3. Researcher submits login form <br> 4. Researcher is redirected to the researcher view of the game
+|Exception Path| 1. EP1 <br> 2. EP3
+|Test Description| 1. Test that the researcher credentials are validated correctly <br> 2. Test that the researcher is redirected to the researcher view 
 |Test Source| 
 
 ## 24. View Statistics
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
+|Priority| At least partial in MVP. A lot could potentially be done with displaying data, like nice graphics and exportation abilities, but only basic display is necessary for MVP.
+|Estimated Time| 12 hours
 |Triggering Event| Researcher would like to view the statistics obtained from the game data and participants
-|Description| Store how information about tile de-selections for researchers
+|Description| View stored information about Mahjong Solitaire sessions for researchers
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available<br>2. Researcher is logged in
-|Postconditions| 1. Researcher is able to view various play statistics<br>2. Statistics will most likely be in forms such as graphs, tables, plot charts etc.
-|Normal Execution Path| 1. Researcher logs in<br>2. Statistics are displayed on screen
-|Exception Path| 1. EP1 (Data fetch error)<br>&emsp;a. Researcher logs in<br>&emsp;b. Data fetch error message is displayed
-|Test Description| 1. Cross check between graphs and data inside the database<br>2. Have a data fetch error and make sure the data fetch error is right
+|Preconditions| 1. Server is available <br> 2. Researcher is logged in
+|Postconditions| 1. Researcher is able to view various play statistics <br> 2. Statistics will most likely be in forms such as graphs, tables, plot charts etc.
+|Normal Execution Path| 1. Researcher logs in <br> 2. Statistics are displayed on screen
+|Exception Path| 1. EP1B
+|Test Description| 1. Cross check between graphs and data inside the database <br> 2. Have a data fetch error and make sure the data fetch error is right
 |Test Source| 
 
 ## 25. Researcher Logout
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| Researcher would like to logout of their account
+|Priority| MVP
+|Estimated Time| 2 hours
+|Triggering Event| Researcher selects the Logout button
 |Description| Logs out a researcher from the system
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available<br>2. Researcher is logged in
-|Postconditions| 1. Researcher is logged out<br>2. The login page is displayed on screen
-|Normal Execution Path| 1. Researcher chooses to log out<br>2. Researcher confirms selection<br>3. System redirects researcher to the login page
+|Preconditions| 1. Server is available <br> 2. Researcher is logged in
+|Postconditions| 1. Researcher is logged out <br> 2. The login page is displayed on screen
+|Normal Execution Path| 1. Researcher chooses to log out <br> 2. Researcher confirms selection <br> 3. System redirects researcher to the login page
 |Exception Path| N/A
-|Test Description| 1. Test that the researcher is successfully logged out<br>2. Test that the researcher is successfully redirected to the login page
+|Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the login page
 |Test Source| 
