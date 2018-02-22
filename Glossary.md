@@ -129,3 +129,7 @@
 - [Cognifit's Brain Games](https://www.cognifit.com/aplicaciones/html5/brain/game/mahjong/l/en) is a competitor service which allows users to play Mahjong Solitaire, and markets itself as a service to improve cognitive function.
 
 - [Gamees for the Brain](http://www.gamesforthebrain.com/game/mahjongg/) is a competitor service which allows users to play Mahjong online. It does not guarantee solvability. It markets itself as a service to play games with a focus on entertainment and general cognitive training. 
+
+- [Memory Improvement Tips](https://www.memory-improvement-tips.com/play-mahjong-free-online.html) is a competitor service whch allows users to play Mahjong. It's focus is on users improving their pattern recognition and ability to process spatial arrangements. It gives users 15 minutes to complete a game, and does not guarantee solvability. 
+
+- [Mahjong.co.uk](https://www.mahjong.co.uk/game/Brain+Games:+Mahjongg+(PC)) is a competitor which allows users to download a copy of Mahjong onto their PC. It markets itself as a general brain training game as well as for entertainment purposes. 
