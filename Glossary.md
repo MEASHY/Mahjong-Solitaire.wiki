@@ -127,3 +127,5 @@
 - [Mahjong.com](http://www.mahjong.com/) is a competitor service which allows users to play Mahjong online. However, it does not guarantee solvability. Also, while it exists primarily for the entertainment of the players, our project's primary purpose is to assist researchers studying memory retention in seniors.
 
 - [Cognifit's Brain Games](https://www.cognifit.com/aplicaciones/html5/brain/game/mahjong/l/en) is a competitor service which allows users to play Mahjong Solitaire, and markets itself as a service to improve cognitive function.
+
+- [Gamees for the Brain](http://www.gamesforthebrain.com/game/mahjongg/) is a competitor service which allows users to play Mahjong online. It does not guarantee solvability. It markets itself as a service to play games with a focus on entertainment and general cognitive training. 
