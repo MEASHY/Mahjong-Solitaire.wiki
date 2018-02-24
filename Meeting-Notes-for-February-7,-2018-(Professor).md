@@ -9,7 +9,8 @@
 
 ## Attendance
 
-* Members In Attendance: Eddy, YiJi, Eleni (Professor)
+* Members In Attendance: Eddy, YiJi
+* Other Attendees: Eleni (Professor)
 
 ## Meeting Notes - Feedback from Eleni
 
