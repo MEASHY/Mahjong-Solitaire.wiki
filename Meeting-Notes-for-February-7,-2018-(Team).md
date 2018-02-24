@@ -9,6 +9,7 @@
 ## Attendance
 
 * Members In Attendance: Eddy, Hayden, Malcolm, Stuart, YiJi
+* Other Attendees: None
 
 ## Meeting Notes - Team Meeting
 
