@@ -14,7 +14,8 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Stuart, YiJi, Christine, Ken
+* Team Members In Attendance: Adam, Eddy, Hayden, Stuart, YiJi
+* Other Attendees: Christine, Ken
 
 ## Meeting Notes - Client
 
