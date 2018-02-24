@@ -10,3 +10,4 @@
     - [Feb. 8, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-8,-2018)
     - [Feb. 9, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-9,-2018)
     - [Feb. 15, 2018 (Victor Guana)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-15,-2018)
+    - [Feb. 16, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-February-16,-2018)
