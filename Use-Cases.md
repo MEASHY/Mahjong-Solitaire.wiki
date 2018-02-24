@@ -53,6 +53,11 @@
 23. [Researcher Login](#23-researcher-login)
 24. [View Statistics](#24-view-statistics)
 25. [Researcher Logout](#25-researcher-logout)
+26. [Beginner Mode](#26-beginner-mode)
+27. [Mute Audio](#27-mute-audio)
+28. [Unmute Audio](#28-unmute-audio)
+29. [Include Game Audio](#29-include-game-audio)
+30. [Add Translated UI](#30-add-translated-ui)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -454,4 +459,84 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Normal Execution Path| 1. Researcher chooses to log out <br> 2. Researcher confirms selection <br> 3. System redirects researcher to the login page
 |Exception Path| N/A
 |Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the login page
+|Test Source| 
+
+## 26. Beginner Mode
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement for learning the game.
+|Estimated Time| 2 hours
+|Triggering Event| Game begins
+|Description| Dim all tiles that are not selectable by the player, in order to reduce confusion around which tiles can be selected
+|Participating Actors| Researcher, Player
+|Preconditions| 1. Researcher has selected beginner mode in the lobby
+|Postconditions| 1. Non selectable tiles have been dimmed
+|Normal Execution Path| 1. Player begins the game
+|Exception Path| 1. EP2
+|Test Description| 1. Test that only non selectable tiles are dimmed <br> 2. Test that tiles only dim in beginner mode
+|Test Source| 
+
+## 27. Mute Audio
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement.
+|Estimated Time| 2 hours
+|Triggering Event| Player clicks the mute button
+|Description| All audio feedback is muted for the session
+|Participating Actors| Player
+|Preconditions| 1. Player has begun a game
+|Postconditions| 1. All audio in the session is muted
+|Normal Execution Path| 1. Player clicks the mute button <br> 2. The mute button will change to denote that audio is muted
+|Exception Path| 1. EP2
+|Test Description| 1. Test that all audio is muted <br> 2. Test that audio remains muted between games <br> 3. Test that the mute button changes to denote audio is muted
+|Test Source| 
+
+## 28. Unmute Audio
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement.
+|Estimated Time| 2 hours
+|Triggering Event| Player clicks the mute button
+|Description| All audio feedback is unmuted for the session
+|Participating Actors| Player
+|Preconditions| 1. Player has begun a game <br> 2. The game session has been muted
+|Postconditions| 1. All audio in the session is unmuted
+|Normal Execution Path| 1. Player clicks the mute button <br> 2. The mute button will change to denote that audio is unmuted
+|Exception Path| 1. EP2
+|Test Description| 1. Test that all audio is unmuted <br> 2. Test that audio remains unmuted between games <br> 3. Test that the mute button changes to denote audio is unmuted
+|Test Source| 
+
+## 29. Include Game Audio
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement.
+|Estimated Time| 8 hours
+|Triggering Event| Player performs an action
+|Description| Audio feedback is played for user interactions with the game
+|Participating Actors| Player
+|Preconditions| 1. Player has begun a game
+|Postconditions| 1. Audio is played for user actions
+|Normal Execution Path| 1. Player performs an action that requires audio feedback <br> 2. Audio feedback related to the action plays
+|Exception Path| 1. EP1
+|Test Description| 1. Test that audio is played for actions requiring it
+|Test Source| 
+
+## 30. Add Translated UI
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement.
+|Estimated Time| 4 hours
+|Triggering Event| Player clicks language selection button
+|Description| The UI will be changed to a different language
+|Participating Actors| Player
+|Preconditions| 1. Player is in the game lobby
+|Postconditions| 1. Text is displayed in a different language
+|Normal Execution Path| 1. Player clicks the language selection button <br> 2. The text for the UI changes to a different language <br> 3. The language button changes to represent the current language choice
+|Exception Path| 1. EP1 <br> 2. EP2
+|Test Description| 1. Test that the language displayed changes <br> 2. Test that the language button changes to represent the displayed language
 |Test Source| 
