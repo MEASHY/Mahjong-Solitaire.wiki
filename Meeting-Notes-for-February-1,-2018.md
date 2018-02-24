@@ -8,7 +8,7 @@
 
 ## Attendance
 
-* Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi
+* Team Members In Attendance: Adam, Eddy, Hayden, Malcolm, Stuart, YiJi
 * Other Attendees: Victor Guana (UniCog API)
 
 ## Meeting Notes - Victor Guana and the UniCog API
