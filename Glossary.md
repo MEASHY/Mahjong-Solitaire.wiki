@@ -109,6 +109,27 @@
 </tr>
 </table>
 
+## S
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
+
+<tr>
+	<td>Score</td>
+	<td>A numerical representation of how well the user did while playing a round.</td>
+</tr>
+<tr>
+	<td>Select</td>
+	<td>Highlight a tile. A highlighted tile can be matched with a second tile.</td>
+</tr>
+<tr>
+	<td>Shuffle</td>
+	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout. Available when there are no possible matches.</td>
+</tr>
+
+</table>
+
 ## U
 <table>
 	<tr>
