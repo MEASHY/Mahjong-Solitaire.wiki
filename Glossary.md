@@ -81,10 +81,21 @@
 		<th align="left">Word</th><th align="left">Definition</th>
 	</tr>
 <tr>
+	<td>Score</td>
+	<td>A numerical representation of how well the user did while playing a round.</td>
+</tr>
+<tr>
+	<td>Select</td>
+	<td>Highlight a tile. A highlighted tile can be matched with a second tile.</td>
+</tr>
+<tr>
 	<td>Session</td>
 	<td> The period of time where the Player is logged in and may play games or ask the Researcher to change settings.</td>
 </tr>
-
+<tr>
+	<td>Shuffle</td>
+	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout. Available when there are no possible matches.</td>
+</tr>
 <tr>
 	<td>System</td>
 	<td> "A regularly interacting or interdependent group of items forming a unified whole" <br>
@@ -107,27 +118,6 @@
 	<td>Tileset</td>
 	<td> A set of Mahjong tiles which conform to a specific theme and color palette. This includes the feedback given to the player.</td>
 </tr>
-</table>
-
-## S
-<table>
-	<tr>
-		<th align="left">Word</th><th align="left">Definition</th>
-	</tr>
-
-<tr>
-	<td>Score</td>
-	<td>A numerical representation of how well the user did while playing a round.</td>
-</tr>
-<tr>
-	<td>Select</td>
-	<td>Highlight a tile. A highlighted tile can be matched with a second tile.</td>
-</tr>
-<tr>
-	<td>Shuffle</td>
-	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout. Available when there are no possible matches.</td>
-</tr>
-
 </table>
 
 ## U
