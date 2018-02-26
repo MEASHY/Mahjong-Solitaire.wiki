@@ -58,6 +58,7 @@
 28. [Unmute Audio](#28-unmute-audio)
 29. [Include Game Audio](#29-include-game-audio)
 30. [Add Translated UI](#30-add-translated-ui)
+31. [Export Data as CSV](#31-export-data-as-csv)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -539,4 +540,20 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Normal Execution Path| 1. Player clicks the language selection button <br> 2. The text for the UI changes to a different language <br> 3. The language button changes to represent the current language choice
 |Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the language displayed changes <br> 2. Test that the language button changes to represent the displayed language
+|Test Source| 
+
+## 31. Export Data as CSV
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This would make things easier for the researchers, but they can still do it without this.
+|Estimated Time| 6 hours
+|Triggering Event| Researcher clicks Export CSV button
+|Description| Export the currently viewed data as CSV
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Researcher is logged in <br> 3. Researching is viewing data
+|Postconditions| 1. CSV file is saved to the device
+|Normal Execution Path| 1. Researcher clicks Export CSV button <br> 2. A CSV file is saved to the device <br> 3. Researcher is notified that the export was successful
+|Exception Path| 1. EP1 <br> 2. EP2
+|Test Description| 1. Test that the CSV file is saved in the correct location <br> 2. Test that the notification is given for a correct exportation
 |Test Source| 
