@@ -11,14 +11,19 @@
 - **Completed Sprints**
     - Use Cases
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
+        - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-2))
     - UI Diagram
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
+        - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-2))
     - UML Class Diagram
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-1))
+        - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-2))
     - Release Dates
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates-(Sprint-1))
+        - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates-(Sprint-2))
     - Source Code
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/tree/54168e57b8217b1951a68fdf1d4099f3afca6f02)
+        - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/tree/6045f6f6d6df5a32112c0cab720d69b31e6f7b00)
 
 - [Coding Standards](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards)
 - [Reminders and Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings)
