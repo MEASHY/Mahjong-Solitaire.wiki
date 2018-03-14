@@ -31,7 +31,7 @@
 1. [Select Mahjong Solitaire from UniCog Games](#1-select-mahjong-solitaire-from-unicog-games)
 2. [Player Login](#2-player-login)
 3. [Select Tileset](#3-select-tileset)
-4. [Select Layout Package](#4-select-difficulty-level)
+4. [Select Layout Package](#4-select-layout-package)
 5. [Set Timer Duration](#5-set-timer-duration)
 6. [Begin Timer](#6-begin-timer)
 7. [Begin a Game of Mahjong Solitaire](#7-begin-a-game-of-mahjong-solitaire)
