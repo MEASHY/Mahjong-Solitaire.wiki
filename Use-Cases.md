@@ -561,5 +561,33 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Test Source| 
 
 ## 32. Enable Hint
+## 33. Disable Hint
+|||
+|---|---|
+|Priority|
+|Estimated Time|
+|Triggering Event| 
+|Description| 
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
+|Postconditions|
+|Normal Execution Path|
+|Exception Path| 1. EP2
+|Test Description|
+|Test Source| diately after giving one 
+|Test Source| 
 
 ## 33. Disable Hint
+|||
+|---|---|
+|Priority|
+|Estimated Time|
+|Triggering Event| 
+|Description| 
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
+|Postconditions|
+|Normal Execution Path|
+|Exception Path| 1. EP2
+|Test Description|
+|Test Source| 
