@@ -31,7 +31,7 @@
 1. [Select Mahjong Solitaire from UniCog Games](#1-select-mahjong-solitaire-from-unicog-games)
 2. [Player Login](#2-player-login)
 3. [Select Tileset](#3-select-tileset)
-4. [Select Difficulty Level](#4-select-difficulty-level)
+4. [Select Layout Package](#4-select-difficulty-level)
 5. [Set Timer Duration](#5-set-timer-duration)
 6. [Begin Timer](#6-begin-timer)
 7. [Begin a Game of Mahjong Solitaire](#7-begin-a-game-of-mahjong-solitaire)
@@ -108,20 +108,20 @@ Test Source|
 |Test Description| 1. Test that the tileset changes after selection
 |Test Source| 
 
-## 4. Select Difficulty Level
+## 4. Select Layout Package
 
 |||
 |---|---|
 |Priority| MVP
 |Estimated Time| 16 hours
-|Triggering Event| Researcher selects an appropriate difficulty level for the player
-|Description| The difficulty of the Mahjong game is determined
+|Triggering Event| Researcher selects a package of tile layouts for the Player to play
+|Description| The difficulty and layout of the Mahjong games are determined
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the game lobby
-|Postconditions| 1. Game difficulty is selected
-|Normal Execution Path| 1. Researcher selects difficulty level <br> 2. Difficulty level of the Mahjong game is changed for the Mahjong session
+|Postconditions| 1. Game layout is selected
+|Normal Execution Path| 1. Researcher selects layout package <br> 2. Layout of the Mahjong games are changed for the session
 |Exception Path| 1. EP1
-|Test Description| 1. Test that after selection, the difficulty of the Mahjong game is changed
+|Test Description| 1. Test that after selection, the layout of the Mahjong game is changed
 |Test Source| 
 
 ## 5. Set Timer Duration
