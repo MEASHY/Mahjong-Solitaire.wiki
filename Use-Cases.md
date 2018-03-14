@@ -59,6 +59,8 @@
 29. [Include Game Audio](#29-include-game-audio)
 30. [Add Translated UI](#30-add-translated-ui)
 31. [Export Data as CSV](#31-export-data-as-csv)
+32. [Enable Hint](#32-enable-hint)
+33. [Disable Hint](#33-disable-hint)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -557,3 +559,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the CSV file is saved in the correct location <br> 2. Test that the notification is given for a correct exportation
 |Test Source| 
+
+## 32. Enable Hint
+
+## 33. Disable Hint
