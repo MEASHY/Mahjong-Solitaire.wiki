@@ -23,6 +23,35 @@ If this behaviour does not occur, the test has been failed.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Tile%20De-Selection.png)
 
-## 
+## Correct Match
+
+In order to manually test correct matching, a Mahjong game must be started.
+A single layer layout is recommended for testing.
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Tile%20De-Selection.png)
+
+Next, select two tiles that are matching. 
+When the second tile has been selected, both tiles should disappear and the tiles next to them should become selectable.
+If either of these conditions are not met, the test has failed.
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Correct%20Match.png)
+
+## Incorrect Match
+
+In order to manually test correct matching, a Mahjong game must be started.
+A single layer layout is recommended for testing.
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Incorrect%20Match%20Start.png)
+
+Next, select two tiles that do not match.
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Incorrect%20Match%20Selection.png)
+
+When the second tile has been selected, only the second tile should be highlighted.
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Incorrect%20Match%20Made.png)
+
+If either of these conditions are not met, the test has failed.
+
 
 
