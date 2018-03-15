@@ -265,7 +265,7 @@ Test Source|
 |Description| The set duration has elapsed and post timer events are triggered ([UC10](#10-conclude-a-mahjong-session))
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
-|Postconditions| 1. Post timer events are triggered ([UC10](#10-conclude-a-mahjong-session))
+|Postconditions| 1. Post timer events are triggered
 |Normal Execution Path| 1. Timer has run out <br> 2. System triggers concluding the Mahjong session
 |Exception Path| N/A
 |Test Description| 1. Test that the timer can run down completely
