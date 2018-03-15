@@ -101,7 +101,7 @@
 	</tr>
 <tr>
 	<td>Score</td>
-	<td>A numerical representation of how well the user did while playing a round.</td>
+	<td>Time taken to complete a round</td>
 </tr>
 <tr>
 	<td>Select</td>
