@@ -85,28 +85,28 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 6 hours
-|Triggering Event| Researcher has selected Player Login from the Welcome screen
-|Description| Logs into the system and creates a game session for a player
+|Triggering Event| Researcher selects the Player Login button on the main screen
+|Description| Logs into the system and creates a game session for a Player
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
-|Postconditions| 1. Player is logged into the system and redirected to the game lobby
-|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID <br> 3. Researcher submits the form <br> 4. System redirects to the game lobby
+|Postconditions| 1. Player is logged into the system and redirected to the Game Lobby
+|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
 |Exception Path| 1. EP1 <br> 2. EP3
-|Test Description| 1. Test that player credentials are validated correctly <br>2. Test that the player is moved to the game lobby
+|Test Description| 1. Test that Player credentials are validated correctly <br> 2. Test that the player is moved to the Game Lobby
 |Test Source| 
 
 ## 3. Select Tileset
 
 |||
 |---|---|
-|Priority| Not necessary for MVP, just one tileset is necessary
+|Priority| Not necessary for MVP. Just one tileset is necessary.
 |Estimated Time| 4 hours
-|Triggering Event| Researcher selects a tileset suitable for the player
-|Description| Selects a tileset for use in the Mahjong session
+|Triggering Event| Researcher optionally selects a different tileset
+|Description| While the first available tileset will be selected by default, the researcher can optionally select a different tileset to better suit the player
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the game lobby
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. The tileset for the session is changed
-|Normal Execution Path| 1. Researcher selects a tileset <br> 2. The current Mahjong session uses the tileset selected
+|Normal Execution Path| 1. Researcher selects a different tileset <br> 2. The current Mahjong session uses the newly selected tileset
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the tileset changes after selection
 |Test Source| 
@@ -117,30 +117,30 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 16 hours
-|Triggering Event| Researcher selects a package of tile layouts for the Player to play
-|Description| The difficulty and layout of the Mahjong games are determined
+|Triggering Event| Researcher optionally selects a different package of tile layouts to choose from
+|Description| While the first available layout package will be selected by default, the researcher can optionally select a different layout package to change the selection of available layouts
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the game lobby
-|Postconditions| 1. Game layout is selected
-|Normal Execution Path| 1. Researcher selects layout package <br> 2. Layout of the Mahjong games are changed for the session
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| 1. A new selection of tile layouts is available to choose from <br> 2. The first layout in the package is selected by default, and will be the chosen layout should the researcher start the game
+|Normal Execution Path| 1. Researcher selects a different layout package <br> 2. Selection of layouts to choose from has changed to the newly selected package's layouts
 |Exception Path| 1. EP1
-|Test Description| 1. Test that after selection, the layout of the Mahjong game is changed
+|Test Description| 1. Test that after selection the available layouts to choose from changes <br> 2. Test that after selection and immediately clicking the Start Game button that the selected layout is the first layout from the selected package
 |Test Source| 
 
 ## 5. Set Timer Duration
 
 |||
 |---|---|
-|Priority| Not necessary for MVP, default timer is acceptable
+|Priority| Not necessary for MVP. Just having a default timer duration is acceptable.
 |Estimated Time| 4 hours
-|Triggering Event| Researcher selects the timer to change the default duration
-|Description| Set the duration of the timer
+|Triggering Event| Researcher optionally changes the duration of the timer
+|Description| While the duration of the timer (that counts down to the end of the game session) is set to 15 minutes by default, the researcher can optionally set the duration of the timer to another value
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the game lobby
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. The timer duration is set to the new duration set by the researcher
-|Normal Execution Path| 1. Researcher types in the desired length of the timer
+|Normal Execution Path| 1. Researcher types in the desired duration of the timer
 |Exception Path| 1. EP1
-|Test Description| 1. Test that the timer duration has been set the correct amount and operates correctly <br> 2. Test that the default time is 15 minutes
+|Test Description| 1. Test that the timer duration has been set to the correct amount 2. Test that the timer duration cannot be changed in successive returns to the Game Lobby in the same game session
 |Test Source| 
 
 ## 6. Begin Timer
@@ -149,14 +149,14 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 4 hours
-|Triggering Event| The Player has begun their first game of Mahjong Solitaire
-|Description| Begin a timer which counts down from timer duration set by the researcher before the first game ([UC5](#5-set-timer-duration))
+|Triggering Event| Player has clicked the Start Game button for the first time in the current game session
+|Description| Begin a timer which counts down from a timer duration, optionally changed by the researcher before the first game ([UC5](#5-set-timer-duration))
 |Participating Actors| Researcher, Player
-|Preconditions| 1. Player is logged in <br> 2. Researcher has configured the difficulty and tileset <br> 3. Researcher has set the timer duration
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. An non-visible timer begins counting down
-|Normal Execution Path| 1. The timer begins counting down
+|Normal Execution Path| 1. Researcher optionally changes the timer duration <br> Player clicks the Start Game button <br> 3. The timer begins counting down
 |Exception Path| 1. EP1
-|Test Description| 1. Tests that when the player begins their first game, the timer counts down
+|Test Description| 1. Tests that when the first game in a session begins, the timer counts down
 |Test Source| 
 
 ## 7. Begin a Game of Mahjong Solitaire
@@ -165,14 +165,14 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 8 hours
-|Triggering Event| Player clicks the start button
+|Triggering Event| Player clicks the Start Game button
 |Description| Player confirms they are ready to begin the game
-|Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. The player is logged in <br> 3. The player has clicked the start button
-|Postconditions| 1. The Mahjong Solitaire game begins
-|Normal Execution Path| 1. Player clicks start button <br> 2. Game View becomes active <br> 3. Game Controller becomes active <br> 4. If timer has been paused, resume timer
+|Participating Actors| Researcher, Player
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30]((#30-add-translated-ui)), [UC32](#32-select-layout), [UC33](#33-select-background), [UC34](#34-enable-hints))
+|Postconditions| 1. The Mahjong Solitaire game begins <br> 2. A game session timer is begun if it is the first game in the session ([UC6](#6-begin-timer)), otherwise the timer is resumed from whatever time it was paused at ([UC12](#12-resume-timer))
+|Normal Execution Path| 1. Player clicks the Start Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
-|Test Description| 1. Test that when the player indicates to begin the game, the game begins
+|Test Description| 1. Test that clicking the Start Game button begins a game with all of the correct settings
 |Test Source| 
 
 ## 8. Cancel a Game of Mahjong Solitaire
@@ -183,15 +183,13 @@ Test Source|
 |Estimated Time| 8 hours
 |Triggering Event| Researcher chooses to cancel the Mahjong game
 |Description| Quit the Mahjong game and mark the session data as being incomplete due to a quit
-|Participating Actors| Player, Researcher
+|Participating Actors| Researcher, Player
 |Preconditions| 1. Player is currently playing a Mahjong game
-|Postconditions| 1. Player is returned to the game lobby <br> 2. Data for the session is kept and flagged as “quit”
-|Normal Execution Path| 1. Researcher clicks the quit button <br> 2. Researcher confirms that they want to quit by clicking yes
+|Postconditions| 1. Player is returned to the Game Lobby <br> 2. Data for the session is kept and flagged as “quit” <br> 3. The game session timer is paused ([UC11](#11-pause-timer))
+|Normal Execution Path| 1. Researcher clicks the Quit button <br> 2. Researcher confirms that they want to quit by clicking Quit again
 |Exception Path| 1. EP1A
-|Test Description| 1. Test that the timer is rolled back to before the game began <br> 2. Test that the player is returned to the game lobby <br> 3. Test that the session data has been properly flagged as a quit game
+|Test Description| 1. Test that the player is returned to the Game Lobby <br> 2. Test that the session data has been properly flagged as a quit game <br> 3. Test that the game session timer has been paused
 |Test Source| 
-
-There is currently no way for us to prevent the player from clicking the quit button. If this is not desirable, we should probably have some preventative measure from them doing so. This is mentioned in point number 17 in the sprint 1 review document.
 
 ## 9. Conclude a Mahjong Game
 
@@ -200,13 +198,13 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Priority| MVP
 |Estimated Time| 6 hours
 |Triggering Event| Player has successfully matched all tiles
-|Description| Mahjong game is completed, all tiles are matched and system congratulates player
+|Description| Mahjong game is completed, all tiles are matched, and system congratulates Player and displays their score ([UC22](#22-display-score))
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. The player is logged in <br> 3. Player is playing a Mahjong game
-|Postconditions| 1. A Mahjong game is concluded
-|Normal Execution Path| 1. System ends the Mahjong game <br> 2. System redirects the player to a different screen that will display the score
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is playing a Mahjong game
+|Postconditions| 1. A Mahjong game is concluded <br> 2. Player is returned to the Game Lobby <br> 3. The game session timer is paused ([UC11](#11-pause-timer))
+|Normal Execution Path| 1. Player makes the last remaining match in a game <br> 2. System redirects the player to a different screen that will display the score
 |Exception Path| 1. EP1
-|Test Description| 1. Test that when all tiles are matched, the game ends
+|Test Description| 1. Test that when all tiles are matched, the game ends <br> 2. Test that the session data is properly stored <br> 3. Test that the game session timer has been paused
 |Test Source| 
 
 ## 10. Conclude a Mahjong Session
@@ -215,12 +213,12 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| MVP
 |Estimated Time| 8 hours
-|Triggering Event| Timer has run out
+|Triggering Event| Game session timer has run out
 |Description| The timer has elapsed and the session is ended by the system whether or not the player is done the current game of Mahjong
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br> 2. Player is playing a Mahjong game
-|Postconditions| 1. Player reaches session end screen
-|Normal Execution Path| 1. Player is shown a screen saying their session has ended <br> 2. Player clicks Finish button <br> 3. System automatically logs out the user (same method as researcher logging out)
+|Postconditions| 1. Player reaches session end screen with displayed score for current game ([UC22](#22-display-score)) <br> 2. Player is redirected to the Player Login page
+|Normal Execution Path| 1. Game session timer runs out ([UC13](#13-conclude-timer)) <br> 2. Player is shown a screen saying their session has ended <br> 3. Player clicks Continue button and is redirected to the Player Login page
 |Exception Path| 1. EP1
 |Test Description| 1. Test that when the timer runs out, the session concludes properly
 |Test Source| 
@@ -234,11 +232,11 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| A Mahjong game ends
 |Description| At the end of a Mahjong game, pause a non-visible timer
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. A non-visible timer has paused in the background
 |Normal Execution Path| 1. A non-visible timer has been paused
 |Exception Path| N/A
-|Test Description| 1. Test if the timer has paused in the background <br> 2. Test that timer will conclude session when it runs down
+|Test Description| 1. Test if the timer has paused in the background
 |Test Source| 
 
 ## 12. Resume Timer
@@ -250,11 +248,11 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| A Mahjong game begins
 |Description| At the beginning of a Mahjong game, resume a non-visible timer
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. A non-visible timer has resumed in the background
 |Normal Execution Path| 1. A non-visible timer has been resumed
 |Exception Path| N/A
-|Test Description| 1. Test if the timer has resumed in the background <br> 2. Test that timer will conclude session when it runs down
+|Test Description| 1. Test if the timer has resumed in the background
 |Test Source| 
 
 ## 13. Conclude Timer
@@ -282,11 +280,11 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player selects an unselected Mahjong tile
 |Description| The player selects a Mahjong tile
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Player is notified that they have selected a tile
 |Normal Execution Path| 1. Player selects a tile <br> 2. Tile is selected
 |Exception Path| 1. EP4
-|Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it <br> 4. Test that the player is notified that they were unable to select an unselectable tile
+|Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it
 |Test Source| 
 
 ## 15. De-select Mahjong Tile
@@ -298,7 +296,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player selects a selected Mahjong tile
 |Description| The player de-selects a Mahjong tile
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game <br> 4. A tile was selected
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game <br> 4. A tile was selected
 |Postconditions| 1. Player is notified that they have de-selected a tile
 |Normal Execution Path| 1. Tile is de-selected <br> 2. Player is notified that they have de-selected a tile
 |Exception Path| 1. N/A
@@ -314,7 +312,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player selects two matching tiles
 |Description| Player selects two matching tiles and feedback is given that they are correct
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Player is notified of a correct match <br> 2. Tiles are removed from the board
 |Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second matching tile <br> 3. Player is notified of a correct match <br> 4. The tiles are removed from the gameboard
 |Exception Path| N/A
@@ -330,7 +328,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player selects two non-matching tiles
 |Description| Player selects two non-matching tiles and feedback is given that they are incorrect
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Player is notified of an incorrect match <br> 2. First selected tile is deselected
 |Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second non-matching tile <br> 3. Player is notified of an incorrect match <br> 4. First selected tile is deselected
 |Exception Path| N/A
@@ -343,14 +341,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| MVP
 |Estimated Time| 6 hours
-|Triggering Event| Player has made three consecutive failed tile selections
+|Triggering Event| Player has made three consecutive failed tile matches
 |Description| Player is notified they have gained access to a hint
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Feedback regarding the available hint is given
-|Normal Execution Path| 1. Player makes three consecutive failed tile selections <br> 2. Player is notified of an available hint
+|Normal Execution Path| 1. Player makes three consecutive failed tile matches <br> 2. Player is notified of an available hint
 |Exception Path| 1. EP1 <br> 2. EP5
-|Test Description| 1. Test if notification is displayed on third failed tile selection <br> 2. Test that extra hints are not given if the player chooses not to use the hint 
+|Test Description| 1. Test if notification is displayed on third failed tile matches <br> 2. Test that extra hints are not given if the player chooses not to use the hint 
 |Test Source| 
 
 ## 19. Give Hint
@@ -362,7 +360,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player requests a hint
 |Description| Player is shown a valid move after requesting a hint
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game <br> 4. Player has made three consecutive failed tile selections ([UC18](#18-notify-available-hint)) <br> 5. A hint is available
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game <br> 4. Player has made three consecutive failed tile matches ([UC18](#18-notify-available-hint)) <br> 5. A hint is available
 |Postconditions| 1. Player is shown a valid move
 |Normal Execution Path| 1. Player requests hint <br> 2. Hint is displayed
 |Exception Path| 1. EP2
@@ -378,7 +376,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player has reached a dead game state
 |Description| Player has reached a state of the game where no more moves are possible, so they are given the chance to shuffle the game
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Feedback regarding the available game shuffle is given <br> 2. The game is locked or some other feedback is given indicating that there are no more possible matches
 |Normal Execution Path| 1. Player correctly matches two tiles <br> 2. No more correct matches are possible <br> 3. Player is notified of an available shuffle
 |Exception Path| 1. EP1 <br> 2. EP5
@@ -394,7 +392,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player requests a game shuffle
 |Description| The tiles in the game are shuffled into a new (solvable/random?) configuration after the player requests a shuffle
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is currently in a game <br> 4. Player has reached a dead game state ([UC20](#20-notify-available-shuffle)) <br> 5. A shuffle is available
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game <br> 4. Player has reached a dead game state ([UC20](#20-notify-available-shuffle)) <br> 5. A shuffle is available
 |Postconditions| 1. The tiles in the game are shuffled into a new (solvable/random?) configuration
 |Normal Execution Path| 1. Player requests shuffle <br> 2. Game tiles are shuffled
 |Exception Path| 1. EP2
@@ -407,14 +405,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| MVP
 |Estimated Time| 6 hours
-|Triggering Event| Player has finished a game
+|Triggering Event| A game concludes through the player making every match or the game session timer running out
 |Description| Show the player their overall score of the game that just finished
 |Participating Actors| Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player has completed a game <br> 4. Game is concluded
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Score of the previously played game is displayed on the screen
-|Normal Execution Path| 1. Player finishes game <br> 2. Score is displayed on the screen
+|Normal Execution Path| 1. Player finishes game or game session timer runs out <br> 2. Score is displayed on the screen
 |Exception Path| 1. EP1A
-|Test Description| 1. Test that when the game is completed, the correct score is displayed <br> 2. Test when the timer runs out, the correct score is displayed, for the progress in the previous game
+|Test Description| 1. Test that when the game is completed the correct score is displayed <br> 2. Test that when the timer runs out the correct score is displayed
 |Test Source| 
 
 ## 23. Researcher Login
@@ -427,10 +425,10 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Description| Logs a researcher into the system
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
-|Postconditions| 1. Researcher is redirected to researcher view in the web application
-|Normal Execution Path| 1. Researcher is redirected to a login page <br> 2. Researcher fills out their ID and password <br> 3. Researcher submits login form <br> 4. Researcher is redirected to the researcher view of the game
+|Postconditions| 1. Researcher is redirected to Statistics View in the web application
+|Normal Execution Path| 1. Researcher fills out their ID and password <br> 2. Researcher clicks the Login button <br> 3. Researcher is redirected to the Statistics View of the game
 |Exception Path| 1. EP1 <br> 2. EP3
-|Test Description| 1. Test that the researcher credentials are validated correctly <br> 2. Test that the researcher is redirected to the researcher view 
+|Test Description| 1. Test that the researcher credentials are validated correctly <br> 2. Test that the researcher is redirected to the Statistics View
 |Test Source| 
 
 ## 24. View Statistics
@@ -459,10 +457,10 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Description| Logs out a researcher from the system
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Researcher is logged in
-|Postconditions| 1. Researcher is logged out <br> 2. The login page is displayed on screen
-|Normal Execution Path| 1. Researcher chooses to log out <br> 2. Researcher confirms selection <br> 3. System redirects researcher to the login page
+|Postconditions| 1. Researcher is logged out <br> 2. Researcher is redirected to the main page
+|Normal Execution Path| 1. Researcher clicks Logout button <br> 2. System redirects Researcher to the main page
 |Exception Path| N/A
-|Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the login page
+|Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the main page
 |Test Source| 
 
 ## 26. Enable Beginner Mode
@@ -471,14 +469,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| Not necessary for MVP. This is a quality of life improvement for learning the game.
 |Estimated Time| 2 hours
-|Triggering Event| Game begins
+|Triggering Event| Researcher optionally selects Beginner Mode in the Game Lobby
 |Description| Dim all tiles that are not selectable by the player, in order to reduce confusion around which tiles can be selected
-|Participating Actors| Researcher, Player
-|Preconditions| 1. Researcher has selected beginner mode in the lobby
-|Postconditions| 1. Non selectable tiles have been dimmed
-|Normal Execution Path| 1. Player begins the game
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| 1. When a game is started non-selectable tiles have been dimmed
+|Normal Execution Path| 1. Researcher selects Beginner Mode in the Game Lobby <br> 2. When a game is started it is in Beginner Mode
 |Exception Path| 1. EP2
-|Test Description| 1. Test that only non selectable tiles are dimmed <br> 2. Test that tiles only dim in beginner mode
+|Test Description| 1. Test that only non-selectable tiles are dimmed <br> 2. Test that tiles only dim in Beginner Mode
 |Test Source| 
 
 ## 27. Mute Audio
@@ -487,14 +485,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| Not necessary for MVP. This is a quality of life improvement.
 |Estimated Time| 2 hours
-|Triggering Event| Player clicks the mute button
+|Triggering Event| Player clicks the Mute button
 |Description| All audio feedback is muted for the session
 |Participating Actors| Player
-|Preconditions| 1. Player has begun a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. All audio in the session is muted
-|Normal Execution Path| 1. Player clicks the mute button <br> 2. The mute button will change to denote that audio is muted
+|Normal Execution Path| 1. Player clicks the Mute button <br> 2. The Mute button will change to denote that audio is muted
 |Exception Path| 1. EP2
-|Test Description| 1. Test that all audio is muted <br> 2. Test that audio remains muted between games <br> 3. Test that the mute button changes to denote audio is muted
+|Test Description| 1. Test that all audio is muted <br> 2. Test that audio remains muted between games <br> 3. Test that the Mute button changes to denote audio is muted
 |Test Source| 
 
 ## 28. Unmute Audio
@@ -503,14 +501,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| Not necessary for MVP. This is a quality of life improvement.
 |Estimated Time| 2 hours
-|Triggering Event| Player clicks the mute button
+|Triggering Event| Player clicks the Mute button
 |Description| All audio feedback is unmuted for the session
 |Participating Actors| Player
-|Preconditions| 1. Player has begun a game <br> 2. The game session has been muted
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game <br> 4. The game session has been muted
 |Postconditions| 1. All audio in the session is unmuted
-|Normal Execution Path| 1. Player clicks the mute button <br> 2. The mute button will change to denote that audio is unmuted
+|Normal Execution Path| 1. Player clicks the Mute button <br> 2. The Mute button will change to denote that audio is unmuted
 |Exception Path| 1. EP2
-|Test Description| 1. Test that all audio is unmuted <br> 2. Test that audio remains unmuted between games <br> 3. Test that the mute button changes to denote audio is unmuted
+|Test Description| 1. Test that all audio is unmuted <br> 2. Test that audio remains unmuted between games <br> 3. Test that the Mute button changes to denote audio is unmuted
 |Test Source| 
 
 ## 29. Include Game Audio
@@ -522,7 +520,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Triggering Event| Player performs an action
 |Description| Audio feedback is played for user interactions with the game
 |Participating Actors| Player
-|Preconditions| 1. Player has begun a game
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game
 |Postconditions| 1. Audio is played for user actions
 |Normal Execution Path| 1. Player performs an action that requires audio feedback <br> 2. Audio feedback related to the action plays
 |Exception Path| 1. EP1
@@ -535,14 +533,14 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| Not necessary for MVP. This is a quality of life improvement.
 |Estimated Time| 4 hours
-|Triggering Event| Player clicks language selection button
+|Triggering Event| Researcher optionally clicks Language Selection button
 |Description| The UI will be changed to a different language
-|Participating Actors| Player
-|Preconditions| 1. Player is in the game lobby
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. Text is displayed in a different language
-|Normal Execution Path| 1. Player clicks the language selection button <br> 2. The text for the UI changes to a different language <br> 3. The language button changes to represent the current language choice
+|Normal Execution Path| 1. Researcher clicks the Language Selection button <br> 2. The text for the UI changes to a different language <br> 3. The Language Selection button changes to represent the current language choice
 |Exception Path| 1. EP1 <br> 2. EP2
-|Test Description| 1. Test that the language displayed changes <br> 2. Test that the language button changes to represent the displayed language
+|Test Description| 1. Test that the language displayed changes <br> 2. Test that the Language Selection button changes to represent the displayed language
 |Test Source| 
 
 ## 31. Export Data as CSV
@@ -551,60 +549,60 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |---|---|
 |Priority| Not necessary for MVP. This would make things easier for the researchers, but they can still do it without this.
 |Estimated Time| 6 hours
-|Triggering Event| Researcher clicks Export CSV button
+|Triggering Event| Researcher clicks Export to Excel button
 |Description| Export the currently viewed data as CSV
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Researcher is logged in <br> 3. Researching is viewing data
 |Postconditions| 1. CSV file is saved to the device
-|Normal Execution Path| 1. Researcher clicks Export CSV button <br> 2. A CSV file is saved to the device <br> 3. Researcher is notified that the export was successful
+|Normal Execution Path| 1. Researcher clicks Export to Excel button <br> 2. A CSV file is saved to the device <br> 3. Researcher is notified that the export was successful
 |Exception Path| 1. EP1 <br> 2. EP2
-|Test Description| 1. Test that the CSV file is saved in the correct location <br> 2. Test that the notification is given for a correct exportation
+|Test Description| 1. Test that the CSV file is saved in the correct location
 |Test Source| 
 
 ## 32. Select Layout
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| 
-|Description| 
-|Participating Actors| 
-|Preconditions| 
-|Postconditions| 
-|Normal Execution Path| 
-|Exception Path| 
-|Test Description| 
+|Priority| MVP
+|Estimated Time| 4 hours
+|Triggering Event| Researcher optionally selects a different layout
+|Description| While the first available layout will be selected by default, the researcher can optionally select a different layout
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| The layout for the session is changed
+|Normal Execution Path| 1. Researcher selects a different layout <br> 2. The current Mahjong session uses the newly selected layout
+|Exception Path| 1. EP1
+|Test Description| 1. Test that the layout changes after selection
 |Test Source| 
 
 ## 33. Select Background
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 
-|Triggering Event| 
-|Description| 
-|Participating Actors| 
-|Preconditions| 
-|Postconditions| 
-|Normal Execution Path| 
-|Exception Path| 
-|Test Description| 
+|Priority| Not necessary for MVP. Only one game background is needed for MVP.
+|Estimated Time| 4 hours
+|Triggering Event| Researcher optionally selects a different game background
+|Description| While the first available game background will be selected by default, the researcher can optionally select a different game background to better suit the player
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| 1. The game background for the session is changed
+|Normal Execution Path| 1. Researcher selects a different game background <br> 2. The current Mahjong session uses the newly selected game background
+|Exception Path| 1. EP1
+|Test Description| 1. Test that the game background changes after selection
 |Test Source| 
 
 ## 34. Enable Hints
 
 |||
 |---|---|
-|Priority| 
-|Estimated Time| 2 Hours
-|Triggering Event| The researcher checks the "Enable Hint" checkbox in the  game lobby
-|Description| Allow the player to receive hints during the game.
+|Priority| MVP
+|Estimated Time| 2 hours
+|Triggering Event| Researcher optionally selects Enable Hints in the Game Lobby
+|Description| Allow the player to receive hints during the game
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
-|Postconditions| The player will receive hints in during the game if they make 3 incorrect matches
-|Normal Execution Path| 1. Researcher checks box to enable hints <br> 2. Hints are enabled
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| 1. When a game is started hints are enabled ([UC18](#18-notify-available-hint))
+|Normal Execution Path| 1. Researcher selects Enable Hints in the Game Lobby <br> 2. When a game is started hints are enabled
 |Exception Path| 1. EP2
-|Test Description| 
+|Test Description| 1. Test that hints are offered when enabled <br> 2. Test that hints are not offered when not enabled
 |Test Source| 
