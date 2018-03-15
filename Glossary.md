@@ -32,7 +32,7 @@
 	</tr>
 <tr>
 	<td>Highlight</td>
-	<td> </td>
+	<td> Add a border glow effect to one or two tiles</td>
 </tr>
 
 <tr>
