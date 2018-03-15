@@ -53,14 +53,15 @@
 23. [Researcher Login](#23-researcher-login)
 24. [View Statistics](#24-view-statistics)
 25. [Researcher Logout](#25-researcher-logout)
-26. [Beginner Mode](#26-beginner-mode)
+26. [Enable Beginner Mode](#26-enable-beginner-mode)
 27. [Mute Audio](#27-mute-audio)
 28. [Unmute Audio](#28-unmute-audio)
 29. [Include Game Audio](#29-include-game-audio)
 30. [Add Translated UI](#30-add-translated-ui)
 31. [Export Data as CSV](#31-export-data-as-csv)
-32. [Enable Hint](#32-enable-hint)
-33. [Disable Hint](#33-disable-hint)
+32. [Select Layout](#32-select-layout)
+33. [Select Background](#33-select-background)
+34. [Enable Hints](#34-enable-hints)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -464,7 +465,7 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the login page
 |Test Source| 
 
-## 26. Beginner Mode
+## 26. Enable Beginner Mode
 
 |||
 |---|---|
@@ -560,7 +561,40 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Test Description| 1. Test that the CSV file is saved in the correct location <br> 2. Test that the notification is given for a correct exportation
 |Test Source| 
 
-## 32. Enable Hint
+## 32. Select Layout
+
+|||
+|---|---|
+|Priority| 
+|Estimated Time| 
+|Triggering Event| 
+|Description| 
+|Participating Actors| 
+|Preconditions| 
+|Postconditions| 
+|Normal Execution Path| 
+|Exception Path| 
+|Test Description| 
+|Test Source| 
+
+## 33. Select Background
+
+|||
+|---|---|
+|Priority| 
+|Estimated Time| 
+|Triggering Event| 
+|Description| 
+|Participating Actors| 
+|Preconditions| 
+|Postconditions| 
+|Normal Execution Path| 
+|Exception Path| 
+|Test Description| 
+|Test Source| 
+
+## 34. Enable Hints
+
 |||
 |---|---|
 |Priority| 
@@ -573,19 +607,4 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Normal Execution Path| 1. Researcher checks box to enable hints <br> 2. Hints are enabled
 |Exception Path| 1. EP2
 |Test Description| 
-|Test Source|
-
-## 33. Disable Hint
-|||
-|---|---|
-|Priority| 
-|Estimated Time| 2 Hours
-|Triggering Event| The researcher unchecks the "Enable Hint" checkbox in the  game lobby
-|Description| Do not allow the player to receive hints during the Mahjong game
-|Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
-|Postconditions| The player will not receive hints in during the game
-|Normal Execution Path| 1. Researcher unchecks box to enable hints <br> 2. Hints are disabled
-|Exception Path| 1. EP2
-|Test Description|
 |Test Source| 
