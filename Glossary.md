@@ -62,6 +62,11 @@
 	<td>Login Form</td>
 	<td> Where the Player or Researcher are prompted to enter their credentials before accessing either the Game Lobby, so that actions can be tracked and identifiable, or the Researcher View.</td>
 </tr>
+<tr>
+	<td>Layout</td>
+	<td> An arrangement of tiles, independent of the symbols on the tiles. The height of the layout can vary,
+ and tiles can be stacked on one or more tiles underneath it</td>
+</tr>
 </table>
 
 ## M
