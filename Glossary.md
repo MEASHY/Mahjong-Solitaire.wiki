@@ -1,3 +1,14 @@
+## B
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
+<tr>
+	<td>Background</td>
+	<td>The graphic displayed behind the mahjong tiles and UI on the game screen</td>
+</tr>
+</table>
+
 ## E
 <table>
 	<tr>
