@@ -563,30 +563,29 @@ There is currently no way for us to prevent the player from clicking the quit bu
 ## 32. Enable Hint
 |||
 |---|---|
-|Priority|
-|Estimated Time|
-|Triggering Event| 
-|Description| 
+|Priority| 
+|Estimated Time| 2 Hours
+|Triggering Event| The researcher checks the "Enable Hint" checkbox in the  game lobby
+|Description| Allow the player to receive hints during the game.
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
-|Postconditions|
-|Normal Execution Path|
+|Postconditions| The player will receive hints in during the game if they make 3 incorrect matches
+|Normal Execution Path| 1. Researcher checks box to enable hints <br> 2. Hints are enabled
 |Exception Path| 1. EP2
-|Test Description|
-|Test Source| diately after giving one 
-|Test Source| 
+|Test Description| 
+|Test Source|
 
 ## 33. Disable Hint
 |||
 |---|---|
-|Priority|
-|Estimated Time|
-|Triggering Event| 
-|Description| 
+|Priority| 
+|Estimated Time| 2 Hours
+|Triggering Event| The researcher unchecks the "Enable Hint" checkbox in the  game lobby
+|Description| Do not allow the player to receive hints during the Mahjong game
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in Lobby
-|Postconditions|
-|Normal Execution Path|
+|Postconditions| The player will not receive hints in during the game
+|Normal Execution Path| 1. Researcher unchecks box to enable hints <br> 2. Hints are disabled
 |Exception Path| 1. EP2
 |Test Description|
 |Test Source| 
