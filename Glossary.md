@@ -135,6 +135,10 @@
 	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout. Available when there are no possible matches.</td>
 </tr>
 <tr>
+	<td>Statistics</td>
+	<td>A variety of data on a player's performance in a game session.</td>
+</tr>
+<tr>
 	<td>System</td>
 	<td> "A regularly interacting or interdependent group of items forming a unified whole" <br>
         https://www.merriam-webster.com/dictionary/system</td>
