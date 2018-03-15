@@ -52,6 +52,3 @@ When the second tile has been selected, only the second tile should be highlight
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Incorrect%20Match%20Made.png)
 
 If either of these conditions are not met, the test has failed.
-
-
-
