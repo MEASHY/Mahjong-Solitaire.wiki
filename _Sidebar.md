@@ -2,6 +2,7 @@
 
 - **Current Sprint**
     - [Use Cases](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases)
+    - [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Tests)
     - [Storyboard and UI Diagrams](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Storyboard-and-UI-Diagrams)
     - [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram)
     - [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates)
