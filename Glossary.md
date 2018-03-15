@@ -9,6 +9,17 @@
 </tr>
 </table>
 
+## D
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
+<tr>
+	<td>Dim</td>
+	<td> Change a tile's color to grey.</td>
+</tr>
+</table>
+
 ## E
 <table>
 	<tr>
