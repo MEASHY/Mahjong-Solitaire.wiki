@@ -1,1 +1,0 @@
-![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Navigational%20Diagram.png)
