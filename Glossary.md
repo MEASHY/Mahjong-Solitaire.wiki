@@ -85,7 +85,10 @@
 	<tr>
 		<th align="left">Word</th><th align="left">Definition</th>
 	</tr>
-
+<tr>
+	<td>Package</td>
+	<td>A prearranged selection of layouts</td>
+</tr>
 <tr>
 	<td>Player</td>
 	<td>"A person who takes part or is skilled in some game or sport." <br>http://www.dictionary.com/browse/player
