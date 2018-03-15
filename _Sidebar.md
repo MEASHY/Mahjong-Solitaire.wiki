@@ -2,7 +2,7 @@
 
 - **Current Sprint**
     - [Use Cases](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases)
-    - [UI Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram)
+    - [Storyboard and UI Diagrams](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Storyboard-and-UI-Diagrams)
     - [UML Class Diagram](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram)
     - [Release Dates](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Release-Dates)
     - [Source Code](https://github.com/MEASHY/Mahjong-Solitaire)
@@ -16,6 +16,7 @@
     - UI Diagrams
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
         - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-2))
+        - [Sprint 3](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Storyboard-and-UI-Diagrams-(Sprint-3))
     - UML Class Diagram
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-1))
         - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UML-Class-Diagram-(Sprint-2))
