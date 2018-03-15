@@ -561,7 +561,6 @@ There is currently no way for us to prevent the player from clicking the quit bu
 |Test Source| 
 
 ## 32. Enable Hint
-## 33. Disable Hint
 |||
 |---|---|
 |Priority|
