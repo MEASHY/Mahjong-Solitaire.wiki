@@ -19,10 +19,19 @@
 	<td> In a game of Mahjong, the Player must select matching Tiles on the Game Board to remove them and accumulate score. The game ends when the timer runs out, or all pieces have been matched.</td>
 </tr>
 
+## H
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
+<tr>
+	<td>Highlight</td>
+	<td> </td>
+</tr>
 
 <tr>
-	<td>Game Board</td>
-	<td> The arrangement of all Mahjong tiles which the Player can interact with.</td>
+	<td>Hint</td>
+	<td> Highlights two matching tiles</td>
 </tr>
 
 <tr>
