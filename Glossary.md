@@ -53,6 +53,16 @@
 </tr>
 </table>
 
+## M
+<table>
+	<tr>
+		<th align="left">Word</th><th align="left">Definition</th>
+	</tr>
+<tr>
+	<td>Match</td>
+	<td> Two selected tiles with the same symbol</td>
+</tr>
+</table>
 
 ## P
 <table>
