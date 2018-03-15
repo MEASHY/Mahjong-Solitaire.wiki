@@ -168,7 +168,7 @@ Test Source|
 |Triggering Event| Player clicks the Start Game button
 |Description| Player confirms they are ready to begin the game
 |Participating Actors| Researcher, Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30](#30-add-translated-ui), [UC32](#32-select-layout), [UC33](#33-select-background), [UC34](#34-enable-hints))
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30](#30-add-translated-ui), [UC32](#32-select-layout), [UC33](#33-select-game-background), [UC34](#34-enable-hints))
 |Postconditions| 1. The Mahjong Solitaire game begins <br> 2. A game session timer is begun if it is the first game in the session ([UC6](#6-begin-timer)), otherwise the timer is resumed from whatever time it was paused at ([UC12](#12-resume-timer))
 |Normal Execution Path| 1. Player clicks the Start Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
