@@ -14,6 +14,8 @@
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
         - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-2))
         - [Sprint 3](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-3))
+    - Manual Tests
+        - [Sprint 3](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Tests-(Sprint-3))
     - UI Diagrams
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-1))
         - [Sprint 2](https://github.com/MEASHY/Mahjong-Solitaire/wiki/UI-Diagram-(Sprint-2))
