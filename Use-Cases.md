@@ -140,7 +140,7 @@ Test Source|
 |Postconditions| 1. The timer duration is set to the new duration set by the researcher
 |Normal Execution Path| 1. Researcher types in the desired duration of the timer
 |Exception Path| 1. EP1
-|Test Description| 1. Test that the timer duration has been set to the correct amount 2. Test that the timer duration cannot be changed in successive returns to the Game Lobby in the same game session
+|Test Description| 1. Test that the timer duration has been set to the correct amount <br> 2. Test that the timer duration cannot be changed in successive returns to the Game Lobby in the same game session
 |Test Source| 
 
 ## 6. Begin Timer
