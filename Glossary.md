@@ -178,7 +178,11 @@
 
 <tr>
 	<td>Tileset</td>
-	<td> A set of Mahjong tiles which conform to a specific theme and color palette. This includes the feedback given to the player.</td>
+	<td>A set of Mahjong tiles which conform to a specific theme and color palette. This includes the feedback given to the player.</td>
+</tr>
+<tr>
+	<td>Timer</td>
+	<td>An indicator of how much time if left in a Mahjong session. Counts down when a game is open, paused in the lobby. Game ends after timer is elapsed. Can be set before starting a session.</td>
 </tr>
 </table>
 
