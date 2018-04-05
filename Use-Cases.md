@@ -391,10 +391,10 @@ Test Source|
 |Priority| MVP
 |Estimated Time| 6 hours
 |Triggering Event| Player requests a game shuffle
-|Description| The tiles in the game are shuffled into a new (solvable/random?) configuration after the player requests a shuffle
+|Description| The tiles in the game are shuffled into a new solvable configuration after the player requests a shuffle
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in a game <br> 4. Player has reached a dead game state ([UC20](#20-notify-available-shuffle)) <br> 5. A shuffle is available
-|Postconditions| 1. The tiles in the game are shuffled into a new (solvable/random?) configuration
+|Postconditions| 1. The tiles in the game are shuffled into a new solvable configuration
 |Normal Execution Path| 1. Player requests shuffle <br> 2. Game tiles are shuffled
 |Exception Path| 1. EP2
 |Test Description| 1. Test that the game is shuffled when requested <br> 2. Test that a shuffle is no longer available to the user immediately after doing one
