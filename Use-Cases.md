@@ -62,6 +62,7 @@
 32. [Select Layout](#32-select-layout)
 33. [Select Game Theme](#33-select-game-theme)
 34. [Enable Hints](#34-enable-hints)
+34. [Add new Layout](#35-add-layout)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -607,7 +608,7 @@ Test Source|
 |Test Description| 1. Test that hints are offered when enabled <br> 2. Test that hints are not offered when not enabled
 |Test Source| 
 
-## Add new Layout
+## 35. Add new Layout
 
 |||
 |---|---|
