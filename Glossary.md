@@ -78,6 +78,10 @@
 	<td> An arrangement of tiles, independent of the symbols on the tiles. The height of the layout can vary,
  and a tile can be stacked on one or more tiles underneath it</td>
 </tr>
+<tr>
+	<td>Layout Studio</td>
+	<td>A page which allows a researcher to create new tile layouts for use</td>
+</tr>
 </table>
 
 ## M
