@@ -154,7 +154,7 @@ Test Source|
 |Participating Actors| Researcher, Player
 |Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
 |Postconditions| 1. An non-visible timer begins counting down
-|Normal Execution Path| 1. Researcher optionally changes the timer duration <br> Player clicks the Start Game button <br> 3. The timer begins counting down
+|Normal Execution Path| 1. Researcher optionally changes the timer duration <br> 2. Player clicks the Start Game button <br> 3. The timer begins counting down
 |Exception Path| 1. EP1
 |Test Description| 1. Tests that when the first game in a session begins, the timer counts down
 |Test Source| 
