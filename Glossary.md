@@ -163,6 +163,11 @@
 	</tr>
 
 <tr>
+	<td>Theme</td>
+	<td>A color scheme including a background plus a selection of colors for tile highlights and buttons.</td>
+</tr>
+
+<tr>
 	<td>Tile (Mahjong)</td>
 	<td> A rectangular game piece with art or symbols on it's face. Typically symbols from the Chinese game "Mahjong".</td>
 </tr>
