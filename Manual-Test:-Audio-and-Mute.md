@@ -39,9 +39,9 @@ Correct matches:
 After testing for no sounds while muted, click the icon again to unmute and test that sound plays again.
 
 For the other 3 sounds see their respective feature tests for how to accomplish them:
-- [Hint](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Hints)
-- [Shuffle](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Shuffle)
-- [Game Complete](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
+- [Hint](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Hints)
+- [Shuffle](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Shuffle)
+- [Game Complete](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 &nbsp;
 
