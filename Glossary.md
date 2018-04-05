@@ -7,6 +7,10 @@
 	<td>Background</td>
 	<td>The graphic displayed behind the mahjong tiles and UI on the game screen</td>
 </tr>
+<tr>
+	<td>Beginner Mode</td>
+	<td>A game mode in which all non selectable tiles are dimmed, to reduce visual confusion</td>
+</tr>
 </table>
 
 ## D
