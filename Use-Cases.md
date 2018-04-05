@@ -606,3 +606,19 @@ Test Source|
 |Exception Path| 1. EP2
 |Test Description| 1. Test that hints are offered when enabled <br> 2. Test that hints are not offered when not enabled
 |Test Source| 
+
+## Add new Layout
+
+|||
+|---|---|
+|Priority|Not necessary for MVP
+|Estimated Time| 8 Hours
+|Triggering Event| Researcher selects 'Layout Studio' on main page
+|Description| Allow the researcher to add an additional layout to the game
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Researcher is on Main page
+|Postconditions| 1. New layout is available for use
+|Normal Execution Path| 1. Researcher selects 'Layout Studio' <br> 2. Researcher chooses dimensions and number of child tiles for the new layout <br> 3. Researcher lays out tiles in desired formation <br> 4. Researcher selects save and fills out form <br> 5. Layout file is saved for further use
+|Exception Path| 
+|Test Description| 1. Test that the layout is saved to the correct location <br> 2. Test that the layout of tiles is correct
+|Test Source|
