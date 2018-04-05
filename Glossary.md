@@ -143,7 +143,7 @@
 </tr>
 <tr>
 	<td>Shuffle</td>
-	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout. Available when there are no possible matches.</td>
+	<td>Rearranges the tiles in a new order that has available matches. Keeps the same tile layout if it is possible to do so and remain solvable, otherwise flattens the layout to ensure solvability. Available when there are no possible matches.</td>
 </tr>
 <tr>
 	<td>Statistics</td>
