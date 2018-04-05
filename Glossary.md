@@ -54,7 +54,7 @@
 	</tr>
 <tr>
 	<td>Highlight</td>
-	<td> Add a border glow effect to one or two tiles</td>
+	<td>Add a color tint to a tile, the specific color depends on the theme selected</td>
 </tr>
 
 <tr>
