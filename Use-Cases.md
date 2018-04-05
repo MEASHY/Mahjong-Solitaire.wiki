@@ -62,7 +62,7 @@
 32. [Select Layout](#32-select-layout)
 33. [Select Game Theme](#33-select-game-theme)
 34. [Enable Hints](#34-enable-hints)
-34. [Add new Layout](#35-add-layout)
+35. [Add new Layout](#35-add-new-layout)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
