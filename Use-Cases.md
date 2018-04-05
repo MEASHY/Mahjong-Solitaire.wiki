@@ -56,8 +56,8 @@
 26. [Enable Beginner Mode](#26-enable-beginner-mode)
 27. [Mute Audio](#27-mute-audio)
 28. [Unmute Audio](#28-unmute-audio)
-29. [Include Game Audio](#29-include-game-audio)
-30. [Add Translated UI](#30-add-translated-ui)
+29. [Play Game Audio](#29-play-game-audio)
+30. [Select UI Language](#30-select-ui-language)
 31. [Export Data as CSV](#31-export-data-as-csv)
 32. [Select Layout](#32-select-layout)
 33. [Select Game Theme](#33-select-game-theme)
@@ -168,7 +168,7 @@ Test Source|
 |Triggering Event| Player clicks the Start Game button
 |Description| Player confirms they are ready to begin the game
 |Participating Actors| Researcher, Player
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30](#30-add-translated-ui), [UC32](#32-select-layout), [UC33](#33-select-game-theme), [UC34](#34-enable-hints))
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30](#30-select-ui-language), [UC32](#32-select-layout), [UC33](#33-select-game-theme), [UC34](#34-enable-hints))
 |Postconditions| 1. The Mahjong Solitaire game begins <br> 2. A game session timer is begun if it is the first game in the session ([UC6](#6-begin-timer)), otherwise the timer is resumed from whatever time it was paused at ([UC12](#12-resume-timer))
 |Normal Execution Path| 1. Player clicks the Start Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
@@ -511,7 +511,7 @@ Test Source|
 |Test Description| 1. Test that all audio is unmuted <br> 2. Test that audio remains unmuted between games <br> 3. Test that the Mute button changes to denote audio is unmuted
 |Test Source| 
 
-## 29. Include Game Audio
+## 29. Play Game Audio
 
 |||
 |---|---|
@@ -527,7 +527,7 @@ Test Source|
 |Test Description| 1. Test that audio is played for actions requiring it
 |Test Source| 
 
-## 30. Add Translated UI
+## 30. Select UI Language
 
 |||
 |---|---|
