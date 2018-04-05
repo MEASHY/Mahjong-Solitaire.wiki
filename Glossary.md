@@ -158,6 +158,10 @@
 	<td>A variety of data on a player's performance in a game session.</td>
 </tr>
 <tr>
+	<td>Solvable</td>
+	<td>An arrangement of tiles is solvable if it has at least one legal sequence of matches in which all tiles can be removed</td>
+</tr>
+<tr>
 	<td>System</td>
 	<td> "A regularly interacting or interdependent group of items forming a unified whole" <br>
         https://www.merriam-webster.com/dictionary/system</td>
