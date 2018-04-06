@@ -9,7 +9,7 @@
 
 <body>
 <h2>Project License: </h2>
-<p>MIT License</p>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/blob/master/LICENSE">MIT License</p>
 
 <body>
 <h2>Documentation: </h2>
