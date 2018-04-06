@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC18](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#18-notify-available-hint), [UC19](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#19-give-hint)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
