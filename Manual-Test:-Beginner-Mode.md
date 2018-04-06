@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC26](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#26-enable-beginner-mode)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
