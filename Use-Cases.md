@@ -62,7 +62,7 @@
 32. [Select Layout](#32-select-layout)
 33. [Select Game Theme](#33-select-game-theme)
 34. [Enable Hints](#34-enable-hints)
-35. [Add new Layout](#35-add-new-layout)
+35. [Add New Layout](#35-add-new-layout)
 36. [Begin a Practice Game of Mahjong Solitaire](#36-begin-a-practice-game-of-mahjong-solitaire)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
@@ -92,7 +92,7 @@ Test Source|
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
 |Postconditions| 1. Player is logged into the system and redirected to the Game Lobby
-|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID, or selects the generic Id option <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
+|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID, or selects the generic ID option <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
 |Exception Path| 1. EP1 <br> 2. EP3
 |Test Description| 1. Test that Player credentials are validated correctly <br> 2. Test that the player is moved to the Game Lobby
 |Test Source| 
@@ -111,7 +111,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects a different tileset <br> 2. The current Mahjong session uses the newly selected tileset
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the tileset changes after selection
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Tileset-Selection)
 
 ## 4. Select Layout Package
 
@@ -127,7 +127,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects a different layout package <br> 2. Selection of layouts to choose from has changed to the newly selected package's layouts
 |Exception Path| 1. EP1
 |Test Description| 1. Test that after selection the available layouts to choose from changes <br> 2. Test that after selection and immediately clicking the Start Game button that the selected layout is the first layout from the selected package
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Package-Selection)
 
 ## 5. Set Timer Duration
 
@@ -143,7 +143,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher types in the desired duration of the timer
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the timer duration has been set to the correct amount <br> 2. Test that the timer duration cannot be changed in successive returns to the Game Lobby in the same game session
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 6. Begin Timer
 
@@ -159,7 +159,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher optionally changes the timer duration <br> 2. Player clicks the Start Game button <br> 3. The timer begins counting down
 |Exception Path| 1. EP1
 |Test Description| 1. Tests that when the first game in a session begins, the timer counts down
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 7. Begin a Game of Mahjong Solitaire
 
@@ -175,7 +175,7 @@ Test Source|
 |Normal Execution Path| 1. Player clicks the Start Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
 |Test Description| 1. Test that clicking the Start Game button begins a game with all of the correct settings
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Starting-a-Game,-Tile-Selections,-and-Matches)
 
 ## 8. Cancel a Game of Mahjong Solitaire
 
@@ -191,7 +191,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher clicks the Quit button <br> 2. Researcher confirms that they want to quit by clicking Quit again
 |Exception Path| 1. EP1A
 |Test Description| 1. Test that the player is returned to the Game Lobby <br> 2. Test that the session data has been properly flagged as a quit game <br> 3. Test that the game session timer has been paused
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 9. Conclude a Mahjong Game
 
@@ -207,7 +207,7 @@ Test Source|
 |Normal Execution Path| 1. Player makes the last remaining match in a game <br> 2. System redirects the player to a different screen that will display the score
 |Exception Path| 1. EP1
 |Test Description| 1. Test that when all tiles are matched, the game ends <br> 2. Test that the session data is properly stored <br> 3. Test that the game session timer has been paused
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 10. Conclude a Mahjong Session
 
@@ -223,7 +223,7 @@ Test Source|
 |Normal Execution Path| 1. Game session timer runs out ([UC13](#13-conclude-timer)) <br> 2. Player is shown a screen saying their session has ended <br> 3. Player clicks Continue button and is redirected to the Player Login page
 |Exception Path| 1. EP1
 |Test Description| 1. Test that when the timer runs out, the session concludes properly
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Session-Ending)
 
 ## 11. Pause Timer
 
@@ -239,7 +239,7 @@ Test Source|
 |Normal Execution Path| 1. A non-visible timer has been paused
 |Exception Path| N/A
 |Test Description| 1. Test if the timer has paused in the background
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 12. Resume Timer
 
@@ -255,7 +255,7 @@ Test Source|
 |Normal Execution Path| 1. A non-visible timer has been resumed
 |Exception Path| N/A
 |Test Description| 1. Test if the timer has resumed in the background
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 13. Conclude Timer
 
@@ -271,7 +271,7 @@ Test Source|
 |Normal Execution Path| 1. Timer has run out <br> 2. System triggers concluding the Mahjong session
 |Exception Path| N/A
 |Test Description| 1. Test that the timer can run down completely
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Session-Ending)
 
 ## 14. Select Mahjong Tile
 
@@ -287,7 +287,7 @@ Test Source|
 |Normal Execution Path| 1. Player selects a tile <br> 2. Tile is selected
 |Exception Path| 1. EP4
 |Test Description| 1. Test that the tile is selected after the player’s selection <br> 2. Test that the player is notified on the selection of the tile <br> 3. Test that the selection of an unselectable tile does not select it
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Starting-a-Game,-Tile-Selections,-and-Matches)
 
 ## 15. De-select Mahjong Tile
 
@@ -303,7 +303,7 @@ Test Source|
 |Normal Execution Path| 1. Tile is de-selected <br> 2. Player is notified that they have de-selected a tile
 |Exception Path| 1. N/A
 |Test Description| 1. Test that the already selected tile is de-selected after the player’s selection <br> 2. Test that the player is notified on the de-selection of the tile
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Starting-a-Game,-Tile-Selections,-and-Matches)
 
 ## 16. Correct Tile Match
 
@@ -319,7 +319,7 @@ Test Source|
 |Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second matching tile <br> 3. Player is notified of a correct match <br> 4. The tiles are removed from the gameboard
 |Exception Path| N/A
 |Test Description| 1. Test that the player is notified of a correct match <br> 2. Test that the tiles are removed from the gameboard 
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Starting-a-Game,-Tile-Selections,-and-Matches)
 
 ## 17. Incorrect Tile Match
 
@@ -335,7 +335,7 @@ Test Source|
 |Normal Execution Path| 1. Player selects a tile <br> 2. Player selects a second non-matching tile <br> 3. Player is notified of an incorrect match <br> 4. First selected tile is deselected
 |Exception Path| N/A
 |Test Description| 1. Test that the player is notified of an incorrect match <br> 2. Test that the first selected tile is de-selected
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Starting-a-Game,-Tile-Selections,-and-Matches)
 
 ## 18. Notify Available Hint
 
@@ -351,7 +351,7 @@ Test Source|
 |Normal Execution Path| 1. Player makes three consecutive failed tile matches <br> 2. Player is notified of an available hint
 |Exception Path| 1. EP1 <br> 2. EP5
 |Test Description| 1. Test if notification is displayed on third failed tile matches <br> 2. Test that extra hints are not given if the player chooses not to use the hint 
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Hints)
 
 ## 19. Give Hint
 
@@ -367,7 +367,7 @@ Test Source|
 |Normal Execution Path| 1. Player requests hint <br> 2. Hint is displayed
 |Exception Path| 1. EP2
 |Test Description| 1. Test that a valid move is given when requested <br> 2. Test that a hint is no longer available to the player immediately after giving one 
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Hints)
 
 ## 20. Notify Available Shuffle
 
@@ -383,7 +383,7 @@ Test Source|
 |Normal Execution Path| 1. Player correctly matches two tiles <br> 2. No more correct matches are possible <br> 3. Player is notified of an available shuffle
 |Exception Path| 1. EP1 <br> 2. EP5
 |Test Description| 1. Test if notification is displayed on reaching a dead game state <br> 2. Test that proper feedback indicating no more matches are possible is given
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Shuffle)
 
 ## 21. Shuffle Game
 
@@ -399,7 +399,7 @@ Test Source|
 |Normal Execution Path| 1. Player requests shuffle <br> 2. Game tiles are shuffled
 |Exception Path| 1. EP2
 |Test Description| 1. Test that the game is shuffled when requested <br> 2. Test that a shuffle is no longer available to the user immediately after doing one
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Shuffle)
 
 ## 22. Display Score
 
@@ -415,7 +415,7 @@ Test Source|
 |Normal Execution Path| 1. Player finishes game or game session timer runs out <br> 2. Score is displayed on the screen
 |Exception Path| 1. EP1A
 |Test Description| 1. Test that when the game is completed the correct score is displayed <br> 2. Test that when the timer runs out the correct score is displayed
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
 
 ## 23. Researcher Login
 
@@ -479,7 +479,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects Beginner Mode in the Game Lobby <br> 2. When a game is started it is in Beginner Mode
 |Exception Path| 1. EP2
 |Test Description| 1. Test that only non-selectable tiles are dimmed <br> 2. Test that tiles only dim in Beginner Mode
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Beginner-Mode)
 
 ## 27. Mute Audio
 
@@ -495,7 +495,7 @@ Test Source|
 |Normal Execution Path| 1. Player clicks the Mute button <br> 2. The Mute button will change to denote that audio is muted
 |Exception Path| 1. EP2
 |Test Description| 1. Test that all audio is muted <br> 2. Test that audio remains muted between games <br> 3. Test that the Mute button changes to denote audio is muted
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Audio-and-Mute)
 
 ## 28. Unmute Audio
 
@@ -511,7 +511,7 @@ Test Source|
 |Normal Execution Path| 1. Player clicks the Mute button <br> 2. The Mute button will change to denote that audio is unmuted
 |Exception Path| 1. EP2
 |Test Description| 1. Test that all audio is unmuted <br> 2. Test that audio remains unmuted between games <br> 3. Test that the Mute button changes to denote audio is unmuted
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Audio-and-Mute)
 
 ## 29. Play Game Audio
 
@@ -527,7 +527,7 @@ Test Source|
 |Normal Execution Path| 1. Player performs an action that requires audio feedback <br> 2. Audio feedback related to the action plays
 |Exception Path| 1. EP1
 |Test Description| 1. Test that audio is played for actions requiring it
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Audio-and-Mute)
 
 ## 30. Select UI Language
 
@@ -575,7 +575,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects a different layout <br> 2. The current Mahjong session uses the newly selected layout
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the layout changes after selection
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Layout-Selection)
 
 ## 33. Select Game Theme
 
@@ -591,7 +591,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects a different game theme <br> 2. The current Mahjong session uses the newly selected game theme
 |Exception Path| 1. EP1
 |Test Description| 1. Test that the game theme changes after selection
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Theme-Selection)
 
 ## 34. Enable Hints
 
@@ -607,9 +607,9 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects Enable Hints in the Game Lobby <br> 2. When a game is started hints are enabled
 |Exception Path| 1. EP2
 |Test Description| 1. Test that hints are offered when enabled <br> 2. Test that hints are not offered when not enabled
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Hints)
 
-## 35. Add new Layout
+## 35. Add New Layout
 
 |||
 |---|---|
@@ -639,4 +639,4 @@ Test Source|
 |Normal Execution Path| 1. Player clicks the Practice Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
 |Test Description| 1. Test that clicking the Practice Game button begins a game with all of the correct settings <br> 2. Test that the timer does not elapse during the game
-|Test Source| 
+|Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
