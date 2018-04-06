@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC20](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#20-notify-available-shuffle), [UC21](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#21-shuffle-game)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
