@@ -63,7 +63,7 @@
 33. [Select Game Theme](#33-select-game-theme)
 34. [Enable Hints](#34-enable-hints)
 35. [Add new Layout](#35-add-new-layout)
-36. [Begin a Practice Game of Mahjong Solitaire](#35-begin-a-practice-game-of-mahjong-solitaire)
+36. [Begin a Practice Game of Mahjong Solitaire](#36-begin-a-practice-game-of-mahjong-solitaire)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
