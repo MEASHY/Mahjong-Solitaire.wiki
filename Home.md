@@ -9,13 +9,18 @@
 
 <body>
 <h2>Project License: </h2>
-<p>To be determined...</p>
+<p>MIT License</p>
+
+<body>
+<h2>Documentation: </h2>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Client%20Documentation/Administration%20and%20Developer%20Manual.pdf">Administration and Developer Manual</p>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Client%20Documentation/Client%20and%20End-User%20Documentation.pdf">Client and End-User Documentation</p>
 
 <body>
 <h2>Team Logistics: </h2>
-<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards">Coding Standards
-<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings">Reminders and Meetings
-<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes">Meeting Notes
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards">Coding Standards</p>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings">Reminders and Meetings</p>
+<p><a href="https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes">Meeting Notes</p>
 
 <body>
 <footer>
