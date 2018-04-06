@@ -2,7 +2,7 @@
 
 &nbsp;
 
-**Covers:** [UC27](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#27-mute-audio), [UC28](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#28-unmute-audio), [UC29](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#29-play-game-audio)
+**Covers:** [UC27](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#27-mute-audio), [UC28](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#28-unmute-audio), [UC29](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#29-play-game-audio)
 
 Start from the game lobby.
 
