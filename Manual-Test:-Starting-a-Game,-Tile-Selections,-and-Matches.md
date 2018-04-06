@@ -2,7 +2,7 @@
 
 &nbsp;
 
-**Covers:** [UC7](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#7-begin-a-game-of-mahjong-solitaire), [UC14](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#14-select-mahjong-tile), [UC15](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#15-de-select-mahjong-tile), [UC16](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#16-correct-tile-match), [UC17](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#17-incorrect-tile-match)
+**Covers:** [UC7](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#7-begin-a-game-of-mahjong-solitaire), [UC14](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#14-select-mahjong-tile), [UC15](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#15-de-select-mahjong-tile), [UC16](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#16-correct-tile-match), [UC17](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#17-incorrect-tile-match)
 
 Start from the game lobby.
 
