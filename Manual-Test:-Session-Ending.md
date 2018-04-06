@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC10](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#10-conclude-a-mahjong-session), [UC13](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#13-conclude-timer)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
