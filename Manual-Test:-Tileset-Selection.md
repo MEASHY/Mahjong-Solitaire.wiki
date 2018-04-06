@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC3](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#3-select-tileset)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
