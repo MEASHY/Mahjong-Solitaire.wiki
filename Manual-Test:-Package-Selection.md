@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC4](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#4-select-layout-package)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
