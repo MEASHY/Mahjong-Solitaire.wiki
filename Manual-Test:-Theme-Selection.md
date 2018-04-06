@@ -2,7 +2,7 @@
 
 &nbsp;
 
-**Covers:** [UC33](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#33-select-game-theme)
+**Covers:** [UC33](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/#33-select-game-theme)
 
 Start from the game lobby.
 
