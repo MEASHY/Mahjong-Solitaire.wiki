@@ -87,7 +87,7 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 6 hours
-|Triggering Event| Researcher selects the Player Login button on the main screen
+|Triggering Event| Researcher selects the Player Login button on the Main Page
 |Description| Logs into the system and creates a game session for a Player
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
@@ -423,7 +423,7 @@ Test Source|
 |---|---|
 |Priority| MVP
 |Estimated Time| 10 hours
-|Triggering Event| Researcher selects the Researcher Login button on the main screen
+|Triggering Event| Researcher selects the Researcher Login button on the Main Page
 |Description| Logs a researcher into the system
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
@@ -459,10 +459,10 @@ Test Source|
 |Description| Logs out a researcher from the system
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available <br> 2. Researcher is logged in
-|Postconditions| 1. Researcher is logged out <br> 2. Researcher is redirected to the main page
-|Normal Execution Path| 1. Researcher clicks Logout button <br> 2. System redirects Researcher to the main page
+|Postconditions| 1. Researcher is logged out <br> 2. Researcher is redirected to the Main Page
+|Normal Execution Path| 1. Researcher clicks Logout button <br> 2. System redirects Researcher to the Main Page
 |Exception Path| N/A
-|Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the main page
+|Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the Main Page
 |Test Source| 
 
 ## 26. Enable Beginner Mode
@@ -613,15 +613,15 @@ Test Source|
 
 |||
 |---|---|
-|Priority|Not necessary for MVP
-|Estimated Time| 8 Hours
-|Triggering Event| Researcher selects 'Layout Studio' on main page
+|Priority| Not necessary for MVP. This is above and beyond what the client asked for.
+|Estimated Time| 8 hours
+|Triggering Event| Researcher selects 'Layout Studio' on Main Page
 |Description| Allow the researcher to add an additional layout to the game
 |Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Researcher is on Main page
+|Preconditions| 1. Server is available <br> 2. Researcher is on Main Page
 |Postconditions| 1. New layout is available for use
-|Normal Execution Path| 1. Researcher selects 'Layout Studio' <br> 2. Researcher chooses dimensions and number of child tiles for the new layout <br> 3. Researcher lays out tiles in desired formation <br> 4. Researcher selects save and fills out form <br> 5. Layout file is saved for further use
-|Exception Path| 
+|Normal Execution Path| 1. Researcher selects 'Layout Studio' <br> 2. Researcher chooses dimensions and number of child tiles for the new layout <br> 3. Researcher lays out tiles in desired formation <br> 4. Researcher optionally selects Toggle View at any point to see what the layout looks like <br> 5. Researcher selects Save and fills out form <br> 6. Layout file is saved for further use
+|Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the layout is saved to the correct location <br> 2. Test that the layout of tiles is correct
 |Test Source|
 
@@ -629,7 +629,7 @@ Test Source|
 
 |||
 |---|---|
-|Priority| Not necessary for MVP
+|Priority| Not necessary for MVP. A nice, small feature, but hardly important.
 |Estimated Time| 2 hours
 |Triggering Event| Player clicks the Practice Game button
 |Description| Player confirms they wish to play a practice game
@@ -638,5 +638,5 @@ Test Source|
 |Postconditions| 1. The Mahjong Solitaire practice game begins <br> 2. The game session timer does not start, and does not advance if already started.
 |Normal Execution Path| 1. Player clicks the Practice Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
 |Exception Path| 1. EP1
-|Test Description| 1. Test that clicking the Practice Game button begins a game with all of the correct settings <br> 2. Test that the timer does not elapse during the game
+|Test Description| 1. Test that clicking the Practice Game button begins a game with all of the correct settings <br> 2. Test that the timer does not elapse during the game <br> 3. Test that stats are not sent to the server at the game's conclusion
 |Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
