@@ -2,6 +2,8 @@
 
 &nbsp;
 
+**Covers:** [UC32](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#32-select-layout)
+
 Start from the game lobby.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/Lobby.png)
