@@ -623,3 +623,19 @@ Test Source|
 |Exception Path| 
 |Test Description| 1. Test that the layout is saved to the correct location <br> 2. Test that the layout of tiles is correct
 |Test Source|
+
+## 36. Begin a Game of Mahjong Solitaire
+
+|||
+|---|---|
+|Priority| Not necessary for MVP
+|Estimated Time| 2 hours
+|Triggering Event| Player clicks the Practice Game button
+|Description| Player confirms they wish to play a practice game
+|Participating Actors| Researcher, Player
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby <br> 4. Researcher has optionally configured any number of settings for the game session ([UC3](#3-select-tileset), [UC4](#4-select-layout-package), [UC5](#5-set-timer-duration), [UC26](#26-enable-beginner-mode), [UC30](#30-select-ui-language), [UC32](#32-select-layout), [UC33](#33-select-game-theme), [UC34](#34-enable-hints))
+|Postconditions| 1. The Mahjong Solitaire practice game begins <br> 2. The game session timer does not start, and does not advance if already started.
+|Normal Execution Path| 1. Player clicks the Practice Game button <br> 2. Game View becomes active <br> 3. Game Controller becomes active
+|Exception Path| 1. EP1
+|Test Description| 1. Test that clicking the Practice Game button begins a game with all of the correct settings <br> 2. Test that the timer does not elapse during the game
+|Test Source| 
