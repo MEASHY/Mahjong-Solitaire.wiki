@@ -63,6 +63,7 @@
 33. [Select Game Theme](#33-select-game-theme)
 34. [Enable Hints](#34-enable-hints)
 35. [Add new Layout](#35-add-new-layout)
+36. [Add new Layout](#35-begin-a-practice-game-of-mahjong-solitaire)
 
 ## 1. Select Mahjong Solitaire from UniCog Games
 
@@ -624,7 +625,7 @@ Test Source|
 |Test Description| 1. Test that the layout is saved to the correct location <br> 2. Test that the layout of tiles is correct
 |Test Source|
 
-## 36. Begin a Game of Mahjong Solitaire
+## 36. Begin a Practice Game of Mahjong Solitaire
 
 |||
 |---|---|
