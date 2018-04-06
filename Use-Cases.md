@@ -28,58 +28,51 @@
 
 ## Use Cases
 
-1. [Select Mahjong Solitaire from UniCog Games](#1-select-mahjong-solitaire-from-unicog-games)
-2. [Player Login](#2-player-login)
-3. [Select Tileset](#3-select-tileset)
-4. [Select Layout Package](#4-select-layout-package)
-5. [Set Timer Duration](#5-set-timer-duration)
-6. [Begin Timer](#6-begin-timer)
-7. [Begin a Game of Mahjong Solitaire](#7-begin-a-game-of-mahjong-solitaire)
-8. [Cancel a Game of Mahjong Solitaire](#8-cancel-a-game-of-mahjong-solitaire)
-9. [Conclude a Mahjong Game](#9-conclude-a-mahjong-game)
-10. [Conclude a Mahjong Session](#10-conclude-a-mahjong-session)
-11. [Pause Timer](#11-pause-timer)
-12. [Resume Timer](#12-resume-timer)
-13. [Conclude Timer](#13-conclude-timer)
-14. [Select Mahjong Tile](#14-select-mahjong-tile)
-15. [De-select Mahjong Tile](#15-de-select-mahjong-tile)
-16. [Correct Tile Match](#16-correct-tile-match)
-17. [Incorrect Tile Match](#17-incorrect-tile-match)
-18. [Notify Available Hint](#18-notify-available-hint)
-19. [Give Hint](#19-give-hint)
-20. [Notify Available Shuffle](#20-notify-available-shuffle)
-21. [Shuffle Game](#21-shuffle-game)
-22. [Display Score](#22-display-score)
-23. [Researcher Login](#23-researcher-login)
-24. [View Statistics](#24-view-statistics)
-25. [Researcher Logout](#25-researcher-logout)
-26. [Enable Beginner Mode](#26-enable-beginner-mode)
-27. [Mute Audio](#27-mute-audio)
-28. [Unmute Audio](#28-unmute-audio)
-29. [Play Game Audio](#29-play-game-audio)
-30. [Select UI Language](#30-select-ui-language)
-31. [Export Data as CSV](#31-export-data-as-csv)
-32. [Select Layout](#32-select-layout)
-33. [Select Game Theme](#33-select-game-theme)
-34. [Enable Hints](#34-enable-hints)
-35. [Add New Layout](#35-add-new-layout)
-36. [Begin a Practice Game of Mahjong Solitaire](#36-begin-a-practice-game-of-mahjong-solitaire)
-
-## 1. Select Mahjong Solitaire from UniCog Games
-
-|||
+|Number|Name|
 |---|---|
-|Priority| MVP
-|Estimated Time| 2 hours
-|Triggering Event| Researcher selects Mahjong Solitaire from UniCog Games
-|Description| The researcher selects Mahjong Solitaire and is led to the game
-|Participating Actors| Researcher
-|Preconditions| 1. Server is available
-|Postconditions| 1. Researcher is directed to Mahjong Solitaire web game
-Normal Execution Path| 1. Go to UniCog games <br> 2. Select Mahjong from UniCog games selection <br> 3. Confirm selection <br> 4. System redirects to Mahjong Solitaire game
-Exception Path| 1. EP1
-Test Description| 1. Test to make sure that the redirection is fine with every iteration
-Test Source| N/A
+|UC2| [Player Login](#2-player-login)
+|UC3| [Select Tileset](#3-select-tileset)
+|UC4| [Select Layout Package](#4-select-layout-package)
+|UC5| [Set Timer Duration](#5-set-timer-duration)
+|UC6| [Begin Timer](#6-begin-timer)
+|UC7| [Begin a Game of Mahjong Solitaire](#7-begin-a-game-of-mahjong-solitaire)
+|UC8| [Cancel a Game of Mahjong Solitaire](#8-cancel-a-game-of-mahjong-solitaire)
+|UC9| [Conclude a Mahjong Game](#9-conclude-a-mahjong-game)
+|UC10| [Conclude a Mahjong Session](#10-conclude-a-mahjong-session)
+|UC11| [Pause Timer](#11-pause-timer)
+|UC12| [Resume Timer](#12-resume-timer)
+|UC13| [Conclude Timer](#13-conclude-timer)
+|UC14| [Select Mahjong Tile](#14-select-mahjong-tile)
+|UC15| [De-select Mahjong Tile](#15-de-select-mahjong-tile)
+|UC16| [Correct Tile Match](#16-correct-tile-match)
+|UC17| [Incorrect Tile Match](#17-incorrect-tile-match)
+|UC18| [Notify Available Hint](#18-notify-available-hint)
+|UC19| [Give Hint](#19-give-hint)
+|UC20| [Notify Available Shuffle](#20-notify-available-shuffle)
+|UC21| [Shuffle Game](#21-shuffle-game)
+|UC22| [Display Score](#22-display-score)
+|UC23| [Researcher Login](#23-researcher-login)
+|UC24| [View Statistics](#24-view-statistics)
+|UC25| [Researcher Logout](#25-researcher-logout)
+|UC26| [Enable Beginner Mode](#26-enable-beginner-mode)
+|UC27| [Mute Audio](#27-mute-audio)
+|UC28| [Unmute Audio](#28-unmute-audio)
+|UC29| [Play Game Audio](#29-play-game-audio)
+|UC31| [Export Data as CSV](#31-export-data-as-csv)
+|UC32| [Select Layout](#32-select-layout)
+|UC33| [Select Game Theme](#33-select-game-theme)
+|UC34| [Enable Hints](#34-enable-hints)
+|UC35| [Add New Layout](#35-add-new-layout)
+|UC36| [Begin a Practice Game of Mahjong Solitaire](#36-begin-a-practice-game-of-mahjong-solitaire)
+
+## Unimplemented Use Cases
+
+|Number|Name|
+|---|---|
+|UC1| [Select Mahjong Solitaire from UniCog Games](#1-select-mahjong-solitaire-from-unicog-games)
+|UC30| [Select UI Language](#30-select-ui-language)
+
+&nbsp;
 
 ## 2. Player Login
 
@@ -529,22 +522,6 @@ Test Source| N/A
 |Test Description| 1. Test that audio is played for actions requiring it
 |Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Audio-and-Mute)
 
-## 30. Select UI Language
-
-|||
-|---|---|
-|Priority| Not necessary for MVP. This is a quality of life improvement.
-|Estimated Time| 4 hours
-|Triggering Event| Researcher optionally clicks Language Selection button
-|Description| The UI will be changed to a different language
-|Participating Actors| Researcher
-|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
-|Postconditions| 1. Text is displayed in a different language
-|Normal Execution Path| 1. Researcher clicks the Language Selection button <br> 2. The text for the UI changes to a different language <br> 3. The Language Selection button changes to represent the current language choice
-|Exception Path| 1. EP1 <br> 2. EP2
-|Test Description| 1. Test that the language displayed changes <br> 2. Test that the Language Selection button changes to represent the displayed language
-|Test Source| N/A
-
 ## 31. Export Data as CSV
 
 |||
@@ -640,3 +617,35 @@ Test Source| N/A
 |Exception Path| 1. EP1
 |Test Description| 1. Test that clicking the Practice Game button begins a game with all of the correct settings <br> 2. Test that the timer does not elapse during the game <br> 3. Test that stats are not sent to the server at the game's conclusion
 |Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
+
+## 1. Select Mahjong Solitaire from UniCog Games
+
+|||
+|---|---|
+|Priority| MVP
+|Estimated Time| 2 hours
+|Triggering Event| Researcher selects Mahjong Solitaire from UniCog Games
+|Description| The researcher selects Mahjong Solitaire and is led to the game
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available
+|Postconditions| 1. Researcher is directed to Mahjong Solitaire web game
+Normal Execution Path| 1. Go to UniCog games <br> 2. Select Mahjong from UniCog games selection <br> 3. Confirm selection <br> 4. System redirects to Mahjong Solitaire game
+Exception Path| 1. EP1
+Test Description| 1. Test to make sure that the redirection is fine with every iteration
+Test Source| N/A
+
+## 30. Select UI Language
+
+|||
+|---|---|
+|Priority| Not necessary for MVP. This is a quality of life improvement.
+|Estimated Time| 4 hours
+|Triggering Event| Researcher optionally clicks Language Selection button
+|Description| The UI will be changed to a different language
+|Participating Actors| Researcher
+|Preconditions| 1. Server is available <br> 2. Player is logged in <br> 3. Player is in the Game Lobby
+|Postconditions| 1. Text is displayed in a different language
+|Normal Execution Path| 1. Researcher clicks the Language Selection button <br> 2. The text for the UI changes to a different language <br> 3. The Language Selection button changes to represent the current language choice
+|Exception Path| 1. EP1 <br> 2. EP2
+|Test Description| 1. Test that the language displayed changes <br> 2. Test that the Language Selection button changes to represent the displayed language
+|Test Source| N/A
