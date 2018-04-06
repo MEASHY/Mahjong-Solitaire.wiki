@@ -1,5 +1,9 @@
 [Home](https://github.com/MEASHY/Mahjong-Solitaire/wiki)
 
+- [Administration and Developer Manual](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Client%20Documentation/Administration%20and%20Developer%20Manual.pdf)
+
+- [Client and End-User Documentation](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Client%20Documentation/Client%20and%20End-User%20Documentation.pdf)
+
 - **Sprint Breakdown**
     - Use Cases
         - [Sprint 1](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases-(Sprint-1))
