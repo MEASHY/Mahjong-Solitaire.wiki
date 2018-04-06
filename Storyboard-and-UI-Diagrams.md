@@ -61,3 +61,15 @@
 &nbsp;
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/UIMockUp/StatisticsPage.png)
+
+&nbsp;
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/UIMockUp/Studio%20Lobby.png)
+
+&nbsp;
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/UIMockUp/Sudio.png)
+
+&nbsp;
+
+![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/UIMockUp/Studio(save%20pop-up).png)
