@@ -91,7 +91,7 @@ Test Source|
 |Participating Actors| Researcher
 |Preconditions| 1. Server is available
 |Postconditions| 1. Player is logged into the system and redirected to the Game Lobby
-|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
+|Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID, or selects the generic Id option <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
 |Exception Path| 1. EP1 <br> 2. EP3
 |Test Description| 1. Test that Player credentials are validated correctly <br> 2. Test that the player is moved to the Game Lobby
 |Test Source| 
