@@ -79,7 +79,7 @@
 Normal Execution Path| 1. Go to UniCog games <br> 2. Select Mahjong from UniCog games selection <br> 3. Confirm selection <br> 4. System redirects to Mahjong Solitaire game
 Exception Path| 1. EP1
 Test Description| 1. Test to make sure that the redirection is fine with every iteration
-Test Source| 
+Test Source| N/A
 
 ## 2. Player Login
 
@@ -95,7 +95,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher enters the anonymous player ID <br> 2. Researcher enters their researcher ID, or selects the generic ID option <br> 3. Researcher clicks the Login button <br> 4. System redirects to the Game Lobby
 |Exception Path| 1. EP1 <br> 2. EP3
 |Test Description| 1. Test that Player credentials are validated correctly <br> 2. Test that the player is moved to the Game Lobby
-|Test Source| 
+|Test Source| N/A
 
 ## 3. Select Tileset
 
@@ -431,7 +431,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher fills out their ID and password <br> 2. Researcher clicks the Login button <br> 3. Researcher is redirected to the Statistics View of the game
 |Exception Path| 1. EP1 <br> 2. EP3
 |Test Description| 1. Test that the researcher credentials are validated correctly <br> 2. Test that the researcher is redirected to the Statistics View
-|Test Source| 
+|Test Source| N/A
 
 ## 24. View Statistics
 
@@ -447,7 +447,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher logs in <br> 2. Statistics are displayed on screen
 |Exception Path| 1. EP1B
 |Test Description| 1. Cross check between graphs and data inside the database <br> 2. Have a data fetch error and make sure the data fetch error is right
-|Test Source| 
+|Test Source| N/A
 
 ## 25. Researcher Logout
 
@@ -463,7 +463,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher clicks Logout button <br> 2. System redirects Researcher to the Main Page
 |Exception Path| N/A
 |Test Description| 1. Test that the researcher is successfully logged out <br> 2. Test that the researcher is successfully redirected to the Main Page
-|Test Source| 
+|Test Source| N/A
 
 ## 26. Enable Beginner Mode
 
@@ -543,7 +543,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher clicks the Language Selection button <br> 2. The text for the UI changes to a different language <br> 3. The Language Selection button changes to represent the current language choice
 |Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the language displayed changes <br> 2. Test that the Language Selection button changes to represent the displayed language
-|Test Source| 
+|Test Source| N/A
 
 ## 31. Export Data as CSV
 
@@ -559,7 +559,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher clicks Export to Excel button <br> 2. A CSV file is saved to the device <br> 3. Researcher is notified that the export was successful
 |Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the CSV file is saved in the correct location
-|Test Source| 
+|Test Source| N/A
 
 ## 32. Select Layout
 
@@ -623,7 +623,7 @@ Test Source|
 |Normal Execution Path| 1. Researcher selects 'Layout Studio' <br> 2. Researcher chooses dimensions and number of child tiles for the new layout <br> 3. Researcher lays out tiles in desired formation <br> 4. Researcher optionally selects Toggle View at any point to see what the layout looks like <br> 5. Researcher selects Save and fills out form <br> 6. Layout file is saved for further use
 |Exception Path| 1. EP1 <br> 2. EP2
 |Test Description| 1. Test that the layout is saved to the correct location <br> 2. Test that the layout of tiles is correct
-|Test Source|
+|Test Source| N/A
 
 ## 36. Begin a Practice Game of Mahjong Solitaire
 
