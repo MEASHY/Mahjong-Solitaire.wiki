@@ -2,7 +2,7 @@
 
 &nbsp;
 
-**Covers:** [UC6](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#6-begin-timer), [UC8](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#8-cancel-a-game-of-mahjong-solitaire), [UC9](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#9-conclude-a-mahjong-game), [UC11](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#11-pause-timer), [UC12](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#12-resume-timer), [UC22](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#22-display-score), [UC36](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#36-begin-a-practice-game-of-mahjong-solitaire)
+**Covers:** [UC5](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#5-set-timer-duration), [UC6](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#6-begin-timer), [UC8](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#8-cancel-a-game-of-mahjong-solitaire), [UC9](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#9-conclude-a-mahjong-game), [UC11](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#11-pause-timer), [UC12](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#12-resume-timer), [UC22](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#22-display-score), [UC36](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Use-Cases/_edit#36-begin-a-practice-game-of-mahjong-solitaire)
 
 Start from the game lobby.
 
