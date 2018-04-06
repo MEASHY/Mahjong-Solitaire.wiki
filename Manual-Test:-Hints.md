@@ -12,7 +12,7 @@ Check the Enable Hints checkbox.
 
 ![](https://github.com/MEASHY/Mahjong-Solitaire/blob/master/Documentation/Manual%20Tests/SelectHints.png)
 
-Start the game by either hitting Practice Game or Start Game. Make some tile selections and matches. After three incorrect matches in a row (with no correct matches in-between), a Hint button should appear on the right of the screen. Without clicking the Hint button, make a correct match. The button should disappear.
+Start the game by either hitting Practice Game or Start Game. Make some incorrect tile matches. After three incorrect matches in a row (with no correct matches in-between), a Hint button should appear on the right of the screen. Without clicking the Hint button, make a correct match. The button should disappear.
 
 Now make three more incorrect matches and have the Hint button appear again. Whenever the Hint button appears, if audio is unmuted the hint sound should play.
 
