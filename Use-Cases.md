@@ -188,7 +188,7 @@ Test Source|
 |Participating Actors| Researcher, Player
 |Preconditions| 1. Player is currently playing a Mahjong game
 |Postconditions| 1. Player is returned to the Game Lobby <br> 2. Data for the session is kept and flagged as “quit” <br> 3. The game session timer is paused ([UC11](#11-pause-timer))
-|Normal Execution Path| 1. Researcher clicks the Quit button <br> 2. Researcher confirms that they want to quit by clicking Quit again
+|Normal Execution Path| 1. Researcher clicks the Pause button <br> 2. Researcher confirms that they want to quit by clicking Quit
 |Exception Path| 1. EP1A
 |Test Description| 1. Test that the player is returned to the Game Lobby <br> 2. Test that the session data has been properly flagged as a quit game <br> 3. Test that the game session timer has been paused
 |Test Source| [Manual Tests](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Manual-Test:-Timer,-Practice-Game,-Quitting-a-Game,-and-Finishing-a-Game-with-Score)
@@ -219,7 +219,7 @@ Test Source|
 |Description| The timer has elapsed and the session is ended by the system whether or not the player is done the current game of Mahjong
 |Participating Actors| Player
 |Preconditions| 1. Server is available <br> 2. Player is playing a Mahjong game
-|Postconditions| 1. Player reaches session end screen with displayed score for current game ([UC22](#22-display-score)) <br> 2. Player is redirected to the Player Login page
+|Postconditions| 1. Player reaches session end screen with button to continue <br> 2. Player is redirected to the Player Login page
 |Normal Execution Path| 1. Game session timer runs out ([UC13](#13-conclude-timer)) <br> 2. Player is shown a screen saying their session has ended <br> 3. Player clicks Continue button and is redirected to the Player Login page
 |Exception Path| 1. EP1
 |Test Description| 1. Test that when the timer runs out, the session concludes properly
