@@ -33,9 +33,9 @@
         - [Sprint 3](https://github.com/MEASHY/Mahjong-Solitaire/tree/62ffe2019e2ab8f784322e807a053bcd1a95927f)
 
 - [Mahjong Algorithm](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Mahjong-Algorithm)
+- [Glossary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Glossary)
 - [Coding Standards](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Coding-Standards)
 - [Reminders and Meetings](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Reminders-and-Meetings)
-- [Glossary](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Glossary)
 
 - [Meeting Notes](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes)
     - Sprint 1
