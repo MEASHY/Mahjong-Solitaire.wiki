@@ -18,8 +18,8 @@
     - [Mar. 9, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-9,-2018)
     - [Mar. 13, 2018 (Client, Team)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-13,-2018)
     - [Mar. 14, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-14,-2018)
-- Sprint 4 (will be added shortly)
-    - Mar. 16, 2018
-    - Mar. 21, 2018
-    - Mar. 23, 2018
-    - Mar. 28, 2018
+    - [Mar. 16, 2018 (TA Demo)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-16,-2018)
+- Sprint 4
+    - [Mar. 21, 2018 (Team)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-21,-2018)
+    - [Mar. 23, 2018 (TA)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-23,-2018)
+    - [Mar. 28, 2018 (Client)](https://github.com/MEASHY/Mahjong-Solitaire/wiki/Meeting-Notes-for-March-28,-2018)
