@@ -38,8 +38,8 @@
             * Pause symbol is fine - doesn’t have to be a button
             * Hint and shuffle can stay as buttons with words
 * On Tablet
-        * Game is centered on screen and works fine on tablet
-        * It’s an ASUS Zenpad 10
+    * Game is centered on screen and works fine on tablet
+    * It’s an ASUS Zenpad 10
 * Logging into Game Session
     * If we check off generic ID then we can gray out the researcher ID box
 * Translation
